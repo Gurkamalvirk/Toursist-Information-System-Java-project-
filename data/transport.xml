@@ -1,0 +1,1002 @@
+<transport>
+  <service>
+    <id>1</id>
+    <name>Paris Train Service</name>
+    <type>Train</type>
+    <city>Paris</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>4.21</price>
+  </service>
+  <service>
+    <id>2</id>
+    <name>Paris Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Paris</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>1.33</price>
+  </service>
+  <service>
+    <id>3</id>
+    <name>Paris Metro Service</name>
+    <type>Metro</type>
+    <city>Paris</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>4.7</price>
+  </service>
+  <service>
+    <id>4</id>
+    <name>Paris Taxi Service</name>
+    <type>Taxi</type>
+    <city>Paris</city>
+    <schedule>24/7</schedule>
+    <price>1.92</price>
+  </service>
+  <service>
+    <id>5</id>
+    <name>Paris Tram Service</name>
+    <type>Tram</type>
+    <city>Paris</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>5.62</price>
+  </service>
+  <service>
+    <id>6</id>
+    <name>Tokyo Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Tokyo</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>0.68</price>
+  </service>
+  <service>
+    <id>7</id>
+    <name>Tokyo Taxi Service</name>
+    <type>Taxi</type>
+    <city>Tokyo</city>
+    <schedule>24/7</schedule>
+    <price>0.72</price>
+  </service>
+  <service>
+    <id>8</id>
+    <name>Tokyo Ferry Service</name>
+    <type>Ferry</type>
+    <city>Tokyo</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.34</price>
+  </service>
+  <service>
+    <id>9</id>
+    <name>Tokyo Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Tokyo</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>1.87</price>
+  </service>
+  <service>
+    <id>10</id>
+    <name>Tokyo Train Service</name>
+    <type>Train</type>
+    <city>Tokyo</city>
+    <schedule>24/7</schedule>
+    <price>4.59</price>
+  </service>
+  <service>
+    <id>11</id>
+    <name>New York Bus Service</name>
+    <type>Bus</type>
+    <city>New York</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.02</price>
+  </service>
+  <service>
+    <id>12</id>
+    <name>New York Train Service</name>
+    <type>Train</type>
+    <city>New York</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>4.55</price>
+  </service>
+  <service>
+    <id>13</id>
+    <name>New York Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>New York</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>3.02</price>
+  </service>
+  <service>
+    <id>14</id>
+    <name>New York Ferry Service</name>
+    <type>Ferry</type>
+    <city>New York</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.63</price>
+  </service>
+  <service>
+    <id>15</id>
+    <name>New York Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>New York</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>2.48</price>
+  </service>
+  <service>
+    <id>16</id>
+    <name>London Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>London</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>1.63</price>
+  </service>
+  <service>
+    <id>17</id>
+    <name>London Metro Service</name>
+    <type>Metro</type>
+    <city>London</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.0</price>
+  </service>
+  <service>
+    <id>18</id>
+    <name>London Taxi Service</name>
+    <type>Taxi</type>
+    <city>London</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.53</price>
+  </service>
+  <service>
+    <id>19</id>
+    <name>London Train Service</name>
+    <type>Train</type>
+    <city>London</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>3.94</price>
+  </service>
+  <service>
+    <id>20</id>
+    <name>London Ferry Service</name>
+    <type>Ferry</type>
+    <city>London</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>0.5</price>
+  </service>
+  <service>
+    <id>21</id>
+    <name>Dubai Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Dubai</city>
+    <schedule>24/7</schedule>
+    <price>4.73</price>
+  </service>
+  <service>
+    <id>22</id>
+    <name>Dubai Tram Service</name>
+    <type>Tram</type>
+    <city>Dubai</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>2.74</price>
+  </service>
+  <service>
+    <id>23</id>
+    <name>Dubai Metro Service</name>
+    <type>Metro</type>
+    <city>Dubai</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>1.19</price>
+  </service>
+  <service>
+    <id>24</id>
+    <name>Dubai Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Dubai</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>0.88</price>
+  </service>
+  <service>
+    <id>25</id>
+    <name>Dubai Ferry Service</name>
+    <type>Ferry</type>
+    <city>Dubai</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>2.32</price>
+  </service>
+  <service>
+    <id>26</id>
+    <name>Rome Bus Service</name>
+    <type>Bus</type>
+    <city>Rome</city>
+    <schedule>24/7</schedule>
+    <price>1.95</price>
+  </service>
+  <service>
+    <id>27</id>
+    <name>Rome Taxi Service</name>
+    <type>Taxi</type>
+    <city>Rome</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>0.5</price>
+  </service>
+  <service>
+    <id>28</id>
+    <name>Rome Metro Service</name>
+    <type>Metro</type>
+    <city>Rome</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>4.39</price>
+  </service>
+  <service>
+    <id>29</id>
+    <name>Rome Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Rome</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>3.09</price>
+  </service>
+  <service>
+    <id>30</id>
+    <name>Rome Train Service</name>
+    <type>Train</type>
+    <city>Rome</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>3.38</price>
+  </service>
+  <service>
+    <id>31</id>
+    <name>Barcelona Ferry Service</name>
+    <type>Ferry</type>
+    <city>Barcelona</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>0.7</price>
+  </service>
+  <service>
+    <id>32</id>
+    <name>Barcelona Metro Service</name>
+    <type>Metro</type>
+    <city>Barcelona</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>1.87</price>
+  </service>
+  <service>
+    <id>33</id>
+    <name>Barcelona Bus Service</name>
+    <type>Bus</type>
+    <city>Barcelona</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>4.52</price>
+  </service>
+  <service>
+    <id>34</id>
+    <name>Barcelona Taxi Service</name>
+    <type>Taxi</type>
+    <city>Barcelona</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>2.56</price>
+  </service>
+  <service>
+    <id>35</id>
+    <name>Barcelona Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Barcelona</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>3.71</price>
+  </service>
+  <service>
+    <id>36</id>
+    <name>Sydney Metro Service</name>
+    <type>Metro</type>
+    <city>Sydney</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>2.08</price>
+  </service>
+  <service>
+    <id>37</id>
+    <name>Sydney Bus Service</name>
+    <type>Bus</type>
+    <city>Sydney</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>3.02</price>
+  </service>
+  <service>
+    <id>38</id>
+    <name>Sydney Tram Service</name>
+    <type>Tram</type>
+    <city>Sydney</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>5.3</price>
+  </service>
+  <service>
+    <id>39</id>
+    <name>Sydney Ferry Service</name>
+    <type>Ferry</type>
+    <city>Sydney</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.62</price>
+  </service>
+  <service>
+    <id>40</id>
+    <name>Sydney Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Sydney</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>4.94</price>
+  </service>
+  <service>
+    <id>41</id>
+    <name>Singapore Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Singapore</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>2.5</price>
+  </service>
+  <service>
+    <id>42</id>
+    <name>Singapore Metro Service</name>
+    <type>Metro</type>
+    <city>Singapore</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>3.49</price>
+  </service>
+  <service>
+    <id>43</id>
+    <name>Singapore Ferry Service</name>
+    <type>Ferry</type>
+    <city>Singapore</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>3.85</price>
+  </service>
+  <service>
+    <id>44</id>
+    <name>Singapore Train Service</name>
+    <type>Train</type>
+    <city>Singapore</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>2.08</price>
+  </service>
+  <service>
+    <id>45</id>
+    <name>Singapore Taxi Service</name>
+    <type>Taxi</type>
+    <city>Singapore</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>2.38</price>
+  </service>
+  <service>
+    <id>46</id>
+    <name>Bangkok Tram Service</name>
+    <type>Tram</type>
+    <city>Bangkok</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>3.06</price>
+  </service>
+  <service>
+    <id>47</id>
+    <name>Bangkok Taxi Service</name>
+    <type>Taxi</type>
+    <city>Bangkok</city>
+    <schedule>24/7</schedule>
+    <price>2.2</price>
+  </service>
+  <service>
+    <id>48</id>
+    <name>Bangkok Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Bangkok</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>1.69</price>
+  </service>
+  <service>
+    <id>49</id>
+    <name>Bangkok Metro Service</name>
+    <type>Metro</type>
+    <city>Bangkok</city>
+    <schedule>24/7</schedule>
+    <price>3.84</price>
+  </service>
+  <service>
+    <id>50</id>
+    <name>Bangkok Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Bangkok</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>0.5</price>
+  </service>
+  <service>
+    <id>51</id>
+    <name>Istanbul Train Service</name>
+    <type>Train</type>
+    <city>Istanbul</city>
+    <schedule>24/7</schedule>
+    <price>2.93</price>
+  </service>
+  <service>
+    <id>52</id>
+    <name>Istanbul Taxi Service</name>
+    <type>Taxi</type>
+    <city>Istanbul</city>
+    <schedule>24/7</schedule>
+    <price>1.82</price>
+  </service>
+  <service>
+    <id>53</id>
+    <name>Istanbul Bus Service</name>
+    <type>Bus</type>
+    <city>Istanbul</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.12</price>
+  </service>
+  <service>
+    <id>54</id>
+    <name>Istanbul Metro Service</name>
+    <type>Metro</type>
+    <city>Istanbul</city>
+    <schedule>24/7</schedule>
+    <price>2.83</price>
+  </service>
+  <service>
+    <id>55</id>
+    <name>Istanbul Tram Service</name>
+    <type>Tram</type>
+    <city>Istanbul</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.62</price>
+  </service>
+  <service>
+    <id>56</id>
+    <name>Berlin Bus Service</name>
+    <type>Bus</type>
+    <city>Berlin</city>
+    <schedule>24/7</schedule>
+    <price>2.2</price>
+  </service>
+  <service>
+    <id>57</id>
+    <name>Berlin Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Berlin</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>2.05</price>
+  </service>
+  <service>
+    <id>58</id>
+    <name>Berlin Taxi Service</name>
+    <type>Taxi</type>
+    <city>Berlin</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>0.5</price>
+  </service>
+  <service>
+    <id>59</id>
+    <name>Berlin Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Berlin</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.26</price>
+  </service>
+  <service>
+    <id>60</id>
+    <name>Berlin Ferry Service</name>
+    <type>Ferry</type>
+    <city>Berlin</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>0.68</price>
+  </service>
+  <service>
+    <id>61</id>
+    <name>Los Angeles Tram Service</name>
+    <type>Tram</type>
+    <city>Los Angeles</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>1.79</price>
+  </service>
+  <service>
+    <id>62</id>
+    <name>Los Angeles Train Service</name>
+    <type>Train</type>
+    <city>Los Angeles</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>3.3</price>
+  </service>
+  <service>
+    <id>63</id>
+    <name>Los Angeles Ferry Service</name>
+    <type>Ferry</type>
+    <city>Los Angeles</city>
+    <schedule>24/7</schedule>
+    <price>3.68</price>
+  </service>
+  <service>
+    <id>64</id>
+    <name>Los Angeles Taxi Service</name>
+    <type>Taxi</type>
+    <city>Los Angeles</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.82</price>
+  </service>
+  <service>
+    <id>65</id>
+    <name>Los Angeles Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Los Angeles</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.36</price>
+  </service>
+  <service>
+    <id>66</id>
+    <name>San Francisco Tram Service</name>
+    <type>Tram</type>
+    <city>San Francisco</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.67</price>
+  </service>
+  <service>
+    <id>67</id>
+    <name>San Francisco Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>San Francisco</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>4.07</price>
+  </service>
+  <service>
+    <id>68</id>
+    <name>San Francisco Ferry Service</name>
+    <type>Ferry</type>
+    <city>San Francisco</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>5.8</price>
+  </service>
+  <service>
+    <id>69</id>
+    <name>San Francisco Bus Service</name>
+    <type>Bus</type>
+    <city>San Francisco</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.9</price>
+  </service>
+  <service>
+    <id>70</id>
+    <name>San Francisco Metro Service</name>
+    <type>Metro</type>
+    <city>San Francisco</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.34</price>
+  </service>
+  <service>
+    <id>71</id>
+    <name>Mumbai Tram Service</name>
+    <type>Tram</type>
+    <city>Mumbai</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>1.61</price>
+  </service>
+  <service>
+    <id>72</id>
+    <name>Mumbai Train Service</name>
+    <type>Train</type>
+    <city>Mumbai</city>
+    <schedule>24/7</schedule>
+    <price>0.92</price>
+  </service>
+  <service>
+    <id>73</id>
+    <name>Mumbai Taxi Service</name>
+    <type>Taxi</type>
+    <city>Mumbai</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>0.88</price>
+  </service>
+  <service>
+    <id>74</id>
+    <name>Mumbai Metro Service</name>
+    <type>Metro</type>
+    <city>Mumbai</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>2.81</price>
+  </service>
+  <service>
+    <id>75</id>
+    <name>Mumbai Bus Service</name>
+    <type>Bus</type>
+    <city>Mumbai</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.82</price>
+  </service>
+  <service>
+    <id>76</id>
+    <name>Delhi Ferry Service</name>
+    <type>Ferry</type>
+    <city>Delhi</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.34</price>
+  </service>
+  <service>
+    <id>77</id>
+    <name>Delhi Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Delhi</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.05</price>
+  </service>
+  <service>
+    <id>78</id>
+    <name>Delhi Metro Service</name>
+    <type>Metro</type>
+    <city>Delhi</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>4.14</price>
+  </service>
+  <service>
+    <id>79</id>
+    <name>Delhi Taxi Service</name>
+    <type>Taxi</type>
+    <city>Delhi</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>2.46</price>
+  </service>
+  <service>
+    <id>80</id>
+    <name>Delhi Bus Service</name>
+    <type>Bus</type>
+    <city>Delhi</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>6.52</price>
+  </service>
+  <service>
+    <id>81</id>
+    <name>Beijing Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Beijing</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>5.6</price>
+  </service>
+  <service>
+    <id>82</id>
+    <name>Beijing Taxi Service</name>
+    <type>Taxi</type>
+    <city>Beijing</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.63</price>
+  </service>
+  <service>
+    <id>83</id>
+    <name>Beijing Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Beijing</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>2.73</price>
+  </service>
+  <service>
+    <id>84</id>
+    <name>Beijing Tram Service</name>
+    <type>Tram</type>
+    <city>Beijing</city>
+    <schedule>24/7</schedule>
+    <price>4.29</price>
+  </service>
+  <service>
+    <id>85</id>
+    <name>Beijing Ferry Service</name>
+    <type>Ferry</type>
+    <city>Beijing</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>3.01</price>
+  </service>
+  <service>
+    <id>86</id>
+    <name>Shanghai Bus Service</name>
+    <type>Bus</type>
+    <city>Shanghai</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>3.21</price>
+  </service>
+  <service>
+    <id>87</id>
+    <name>Shanghai Metro Service</name>
+    <type>Metro</type>
+    <city>Shanghai</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.72</price>
+  </service>
+  <service>
+    <id>88</id>
+    <name>Shanghai Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Shanghai</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>0.97</price>
+  </service>
+  <service>
+    <id>89</id>
+    <name>Shanghai Tram Service</name>
+    <type>Tram</type>
+    <city>Shanghai</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>1.57</price>
+  </service>
+  <service>
+    <id>90</id>
+    <name>Shanghai Taxi Service</name>
+    <type>Taxi</type>
+    <city>Shanghai</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>1.27</price>
+  </service>
+  <service>
+    <id>91</id>
+    <name>Seoul Train Service</name>
+    <type>Train</type>
+    <city>Seoul</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>2.21</price>
+  </service>
+  <service>
+    <id>92</id>
+    <name>Seoul Bus Service</name>
+    <type>Bus</type>
+    <city>Seoul</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>2.19</price>
+  </service>
+  <service>
+    <id>93</id>
+    <name>Seoul Ferry Service</name>
+    <type>Ferry</type>
+    <city>Seoul</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>3.59</price>
+  </service>
+  <service>
+    <id>94</id>
+    <name>Seoul Metro Service</name>
+    <type>Metro</type>
+    <city>Seoul</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>2.9</price>
+  </service>
+  <service>
+    <id>95</id>
+    <name>Seoul Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Seoul</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>4.46</price>
+  </service>
+  <service>
+    <id>96</id>
+    <name>Toronto Train Service</name>
+    <type>Train</type>
+    <city>Toronto</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>1.97</price>
+  </service>
+  <service>
+    <id>97</id>
+    <name>Toronto Metro Service</name>
+    <type>Metro</type>
+    <city>Toronto</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.17</price>
+  </service>
+  <service>
+    <id>98</id>
+    <name>Toronto Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Toronto</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.45</price>
+  </service>
+  <service>
+    <id>99</id>
+    <name>Toronto Taxi Service</name>
+    <type>Taxi</type>
+    <city>Toronto</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>2.8</price>
+  </service>
+  <service>
+    <id>100</id>
+    <name>Toronto Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Toronto</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>4.01</price>
+  </service>
+  <service>
+    <id>101</id>
+    <name>Vancouver Taxi Service</name>
+    <type>Taxi</type>
+    <city>Vancouver</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>2.28</price>
+  </service>
+  <service>
+    <id>102</id>
+    <name>Vancouver Ferry Service</name>
+    <type>Ferry</type>
+    <city>Vancouver</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.14</price>
+  </service>
+  <service>
+    <id>103</id>
+    <name>Vancouver Metro Service</name>
+    <type>Metro</type>
+    <city>Vancouver</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>1.59</price>
+  </service>
+  <service>
+    <id>104</id>
+    <name>Vancouver Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Vancouver</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.92</price>
+  </service>
+  <service>
+    <id>105</id>
+    <name>Vancouver Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Vancouver</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>3.28</price>
+  </service>
+  <service>
+    <id>106</id>
+    <name>Cape Town Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Cape Town</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>3.14</price>
+  </service>
+  <service>
+    <id>107</id>
+    <name>Cape Town Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Cape Town</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>4.15</price>
+  </service>
+  <service>
+    <id>108</id>
+    <name>Cape Town Bus Service</name>
+    <type>Bus</type>
+    <city>Cape Town</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>1.32</price>
+  </service>
+  <service>
+    <id>109</id>
+    <name>Cape Town Ferry Service</name>
+    <type>Ferry</type>
+    <city>Cape Town</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>2.51</price>
+  </service>
+  <service>
+    <id>110</id>
+    <name>Cape Town Train Service</name>
+    <type>Train</type>
+    <city>Cape Town</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>1.84</price>
+  </service>
+  <service>
+    <id>111</id>
+    <name>Cairo Train Service</name>
+    <type>Train</type>
+    <city>Cairo</city>
+    <schedule>24/7</schedule>
+    <price>4.14</price>
+  </service>
+  <service>
+    <id>112</id>
+    <name>Cairo Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Cairo</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>0.86</price>
+  </service>
+  <service>
+    <id>113</id>
+    <name>Cairo Metro Service</name>
+    <type>Metro</type>
+    <city>Cairo</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>4.09</price>
+  </service>
+  <service>
+    <id>114</id>
+    <name>Cairo Tram Service</name>
+    <type>Tram</type>
+    <city>Cairo</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>1.85</price>
+  </service>
+  <service>
+    <id>115</id>
+    <name>Cairo Ferry Service</name>
+    <type>Ferry</type>
+    <city>Cairo</city>
+    <schedule>24/7</schedule>
+    <price>0.5</price>
+  </service>
+  <service>
+    <id>116</id>
+    <name>Mexico City Bus Service</name>
+    <type>Bus</type>
+    <city>Mexico City</city>
+    <schedule>06:00 - 00:00</schedule>
+    <price>1.19</price>
+  </service>
+  <service>
+    <id>117</id>
+    <name>Mexico City Tram Service</name>
+    <type>Tram</type>
+    <city>Mexico City</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>1.86</price>
+  </service>
+  <service>
+    <id>118</id>
+    <name>Mexico City Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Mexico City</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>5.5</price>
+  </service>
+  <service>
+    <id>119</id>
+    <name>Mexico City Taxi Service</name>
+    <type>Taxi</type>
+    <city>Mexico City</city>
+    <schedule>24/7</schedule>
+    <price>3.38</price>
+  </service>
+  <service>
+    <id>120</id>
+    <name>Mexico City Shuttle Service</name>
+    <type>Shuttle</type>
+    <city>Mexico City</city>
+    <schedule>05:00 - 23:00</schedule>
+    <price>4.69</price>
+  </service>
+  <service>
+    <id>121</id>
+    <name>Sao Paulo Bus Service</name>
+    <type>Bus</type>
+    <city>Sao Paulo</city>
+    <schedule>24/7</schedule>
+    <price>1.9</price>
+  </service>
+  <service>
+    <id>122</id>
+    <name>Sao Paulo Ferry Service</name>
+    <type>Ferry</type>
+    <city>Sao Paulo</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>2.89</price>
+  </service>
+  <service>
+    <id>123</id>
+    <name>Sao Paulo Train Service</name>
+    <type>Train</type>
+    <city>Sao Paulo</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>2.43</price>
+  </service>
+  <service>
+    <id>124</id>
+    <name>Sao Paulo Tram Service</name>
+    <type>Tram</type>
+    <city>Sao Paulo</city>
+    <schedule>06:00 - 01:00</schedule>
+    <price>5.45</price>
+  </service>
+  <service>
+    <id>125</id>
+    <name>Sao Paulo Ride-share Service</name>
+    <type>Ride-share</type>
+    <city>Sao Paulo</city>
+    <schedule>05:30 - 23:30</schedule>
+    <price>1.7</price>
+  </service>
+</transport>

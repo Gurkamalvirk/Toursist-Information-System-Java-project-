@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Information System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🌍 Tourist Info System</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#cities" class="nav-link" data-section="cities">Cities</a>
+                <a href="#hotels" class="nav-link" data-section="hotels">Hotels</a>
+                <a href="#transport" class="nav-link" data-section="transport">Transport</a>
+                <a href="#planner" class="nav-link" data-section="planner">Travel Planner</a>
+                <a href="#bookings" class="nav-link" data-section="bookings">My Bookings</a>
+            </nav>
+            <div class="header-actions">
+                <select id="languageSelector" class="language-selector">
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                </select>
+                <button id="loginBtn" class="btn btn-secondary">Login</button>
+                <span id="userInfo" class="user-info" style="display: none;"></span>
+                <button id="logoutBtn" class="btn btn-secondary" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <h1 data-i18n="hero.title">Welcome to Tourist Information System</h1>
+                    <p data-i18n="hero.subtitle">Discover amazing destinations, book hotels, and plan your perfect trip</p>
+                    
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <input type="text" id="globalSearch" placeholder="Search cities, hotels, attractions..." class="search-input">
+                        <select id="searchCategory" class="search-category">
+                            <option value="all">All</option>
+                            <option value="cities">Cities</option>
+                            <option value="hotels">Hotels</option>
+                            <option value="transport">Transport</option>
+                        </select>
+                        <button id="searchBtn" class="btn btn-primary">Search</button>
+                    </div>
+                    
+                    <!-- Search Results -->
+                    <div id="searchResults" class="search-results" style="display: none;"></div>
+                </div>
+
+                <!-- Featured Cities -->
+                <div class="featured-section">
+                    <h2 data-i18n="featured.cities">Featured Cities</h2>
+                    <div id="featuredCities" class="grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cities Section -->
+        <section id="cities" class="section">
+            <div class="container">
+                <h1 data-i18n="cities.title">City Information</h1>
+                <div id="citiesList" class="grid"></div>
+                <div id="cityDetails" class="city-details" style="display: none;"></div>
+            </div>
+        </section>
+
+        <!-- Hotels Section -->
+        <section id="hotels" class="section">
+            <div class="container">
+                <h1 data-i18n="hotels.title">Hotels & Accommodation</h1>
+                
+                <!-- Filters -->
+                <div class="filters">
+                    <input type="text" id="hotelCityFilter" placeholder="City" class="filter-input">
+                    <input type="number" id="minPriceFilter" placeholder="Min Price" class="filter-input">
+                    <input type="number" id="maxPriceFilter" placeholder="Max Price" class="filter-input">
+                    <input type="number" id="minRatingFilter" placeholder="Min Rating" class="filter-input" min="1" max="5" step="0.1">
+                    <button id="applyFilters" class="btn btn-primary">Apply Filters</button>
+                </div>
+                
+                <div id="hotelsList" class="grid"></div>
+                <div id="hotelDetails" class="hotel-details" style="display: none;"></div>
+            </div>
+        </section>
+
+        <!-- Transport Section -->
+        <section id="transport" class="section">
+            <div class="container">
+                <h1 data-i18n="transport.title">Transport Information</h1>
+                
+                <!-- Filters -->
+                <div class="filters">
+                    <select id="transportTypeFilter" class="filter-input">
+                        <option value="">All Types</option>
+                        <option value="Train">Train</option>
+                        <option value="Bus">Bus</option>
+                        <option value="Taxi">Taxi</option>
+                        <option value="Rental Car">Rental Car</option>
+                    </select>
+                    <input type="text" id="transportCityFilter" placeholder="City" class="filter-input">
+                    <button id="applyTransportFilters" class="btn btn-primary">Apply Filters</button>
+                </div>
+                
+                <div id="transportList" class="grid"></div>
+            </div>
+        </section>
+
+        <!-- Travel Planner Section -->
+        <section id="planner" class="section">
+            <div class="container">
+                <h1 data-i18n="planner.title">Travel Planner</h1>
+                <div class="planner-form">
+                    <select id="plannerCity" class="form-input">
+                        <option value="">Select City</option>
+                    </select>
+                    <input type="date" id="startDate" class="form-input">
+                    <input type="date" id="endDate" class="form-input">
+                    <textarea id="preferences" class="form-input" placeholder="Preferences (e.g., cultural sites, nightlife)"></textarea>
+                    <button id="generateItinerary" class="btn btn-primary">Generate Itinerary</button>
+                </div>
+                <div id="itineraryResult" class="itinerary-result"></div>
+            </div>
+        </section>
+
+        <!-- Bookings Section -->
+        <section id="bookings" class="section">
+            <div class="container">
+                <h1 data-i18n="bookings.title">My Bookings</h1>
+                <div id="bookingsList" class="bookings-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-i18n="login.title">Login</h2>
+            <form id="loginForm">
+                <input type="text" id="username" placeholder="Username" required class="form-input">
+                <input type="password" id="password" placeholder="Password" required class="form-input">
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <p class="login-hint">Admin: admin/admin | Tourist: any username</p>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-i18n="booking.title">Book Now</h2>
+            <form id="bookingForm">
+                <input type="hidden" id="bookingType">
+                <input type="hidden" id="bookingItemId">
+                <input type="text" id="bookingName" placeholder="Your Name" required class="form-input">
+                <input type="email" id="bookingEmail" placeholder="Email" required class="form-input">
+                <input type="date" id="bookingDate" required class="form-input">
+                <input type="number" id="bookingGuests" placeholder="Number of Guests" min="1" required class="form-input">
+                <textarea id="bookingNotes" placeholder="Special Requests" class="form-input"></textarea>
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Review Modal -->
+    <div id="reviewModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-i18n="review.title">Leave a Review</h2>
+            <form id="reviewForm">
+                <input type="hidden" id="reviewItemId">
+                <input type="hidden" id="reviewType">
+                <div class="rating-input">
+                    <label data-i18n="review.rating">Rating:</label>
+                    <select id="reviewRating" required class="form-input">
+                        <option value="1">1 Star</option>
+                        <option value="2">2 Stars</option>
+                        <option value="3">3 Stars</option>
+                        <option value="4">4 Stars</option>
+                        <option value="5">5 Stars</option>
+                    </select>
+                </div>
+                <textarea id="reviewComment" placeholder="Your review..." required class="form-input"></textarea>
+                <button type="submit" class="btn btn-primary">Submit Review</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/i18n.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cities.js"></script>
+    <script src="js/hotels.js"></script>
+    <script src="js/transport.js"></script>
+    <script src="js/planner.js"></script>
+    <script src="js/bookings.js"></script>
+    <script src="js/reviews.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/offline.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,527 @@
+<cities>
+  <city>
+    <id>1</id>
+    <name>Paris</name>
+    <country>France</country>
+    <description>Paris is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Botanical garden</name>
+        <description>Botanical garden and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Famous museum</name>
+        <description>Famous museum and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic district</name>
+        <description>Historic district and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>September to November</bestTime>
+  </city>
+  <city>
+    <id>2</id>
+    <name>Tokyo</name>
+    <country>Japan</country>
+    <description>Tokyo is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Street food area</name>
+        <description>Street food area and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Iconic tower</name>
+        <description>Iconic tower and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>3</id>
+    <name>New York</name>
+    <country>USA</country>
+    <description>New York is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Botanical garden</name>
+        <description>Botanical garden and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Local theatre</name>
+        <description>Local theatre and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Waterfront promenade</name>
+        <description>Waterfront promenade and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>4</id>
+    <name>London</name>
+    <country>UK</country>
+    <description>London is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Ancient ruins</name>
+        <description>Ancient ruins and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Shopping district</name>
+        <description>Shopping district and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic district</name>
+        <description>Historic district and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>5</id>
+    <name>Dubai</name>
+    <country>UAE</country>
+    <description>Dubai is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Famous museum</name>
+        <description>Famous museum and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>River cruise</name>
+        <description>River cruise and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>Year-round</bestTime>
+  </city>
+  <city>
+    <id>6</id>
+    <name>Rome</name>
+    <country>Italy</country>
+    <description>Rome is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Ancient ruins</name>
+        <description>Ancient ruins and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic district</name>
+        <description>Historic district and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Waterfront promenade</name>
+        <description>Waterfront promenade and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>April to June</bestTime>
+  </city>
+  <city>
+    <id>7</id>
+    <name>Barcelona</name>
+    <country>Spain</country>
+    <description>Barcelona is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Local theatre</name>
+        <description>Local theatre and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Botanical garden</name>
+        <description>Botanical garden and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Street food area</name>
+        <description>Street food area and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>Year-round</bestTime>
+  </city>
+  <city>
+    <id>8</id>
+    <name>Sydney</name>
+    <country>Australia</country>
+    <description>Sydney is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Shopping district</name>
+        <description>Shopping district and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Art gallery</name>
+        <description>Art gallery and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>Year-round</bestTime>
+  </city>
+  <city>
+    <id>9</id>
+    <name>Singapore</name>
+    <country>Singapore</country>
+    <description>Singapore is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Major cathedral</name>
+        <description>Major cathedral and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic fortress</name>
+        <description>Historic fortress and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic district</name>
+        <description>Historic district and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>April to June</bestTime>
+  </city>
+  <city>
+    <id>10</id>
+    <name>Bangkok</name>
+    <country>Thailand</country>
+    <description>Bangkok is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Local theatre</name>
+        <description>Local theatre and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Shopping district</name>
+        <description>Shopping district and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Cultural market</name>
+        <description>Cultural market and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>September to November</bestTime>
+  </city>
+  <city>
+    <id>11</id>
+    <name>Istanbul</name>
+    <country>Turkey</country>
+    <description>Istanbul is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Iconic tower</name>
+        <description>Iconic tower and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic fortress</name>
+        <description>Historic fortress and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>September to November</bestTime>
+  </city>
+  <city>
+    <id>12</id>
+    <name>Berlin</name>
+    <country>Germany</country>
+    <description>Berlin is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Famous museum</name>
+        <description>Famous museum and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Street food area</name>
+        <description>Street food area and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Shopping district</name>
+        <description>Shopping district and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>13</id>
+    <name>Los Angeles</name>
+    <country>USA</country>
+    <description>Los Angeles is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Cultural market</name>
+        <description>Cultural market and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>River cruise</name>
+        <description>River cruise and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Street food area</name>
+        <description>Street food area and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>Year-round</bestTime>
+  </city>
+  <city>
+    <id>14</id>
+    <name>San Francisco</name>
+    <country>USA</country>
+    <description>San Francisco is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Major cathedral</name>
+        <description>Major cathedral and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic fortress</name>
+        <description>Historic fortress and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic district</name>
+        <description>Historic district and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>November to March</bestTime>
+  </city>
+  <city>
+    <id>15</id>
+    <name>Mumbai</name>
+    <country>India</country>
+    <description>Mumbai is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Waterfront promenade</name>
+        <description>Waterfront promenade and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Famous museum</name>
+        <description>Famous museum and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Shopping district</name>
+        <description>Shopping district and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>16</id>
+    <name>Delhi</name>
+    <country>India</country>
+    <description>Delhi is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Waterfront promenade</name>
+        <description>Waterfront promenade and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Major cathedral</name>
+        <description>Major cathedral and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Botanical garden</name>
+        <description>Botanical garden and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>Year-round</bestTime>
+  </city>
+  <city>
+    <id>17</id>
+    <name>Beijing</name>
+    <country>China</country>
+    <description>Beijing is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Street food area</name>
+        <description>Street food area and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>River cruise</name>
+        <description>River cruise and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Cultural market</name>
+        <description>Cultural market and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>Year-round</bestTime>
+  </city>
+  <city>
+    <id>18</id>
+    <name>Shanghai</name>
+    <country>China</country>
+    <description>Shanghai is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Local theatre</name>
+        <description>Local theatre and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Famous museum</name>
+        <description>Famous museum and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>19</id>
+    <name>Seoul</name>
+    <country>South Korea</country>
+    <description>Seoul is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Botanical garden</name>
+        <description>Botanical garden and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Historic fortress</name>
+        <description>Historic fortress and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>September to November</bestTime>
+  </city>
+  <city>
+    <id>20</id>
+    <name>Toronto</name>
+    <country>Canada</country>
+    <description>Toronto is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Famous museum</name>
+        <description>Famous museum and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>River cruise</name>
+        <description>River cruise and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>21</id>
+    <name>Vancouver</name>
+    <country>Canada</country>
+    <description>Vancouver is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Shopping district</name>
+        <description>Shopping district and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Major cathedral</name>
+        <description>Major cathedral and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Art gallery</name>
+        <description>Art gallery and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>September to November</bestTime>
+  </city>
+  <city>
+    <id>22</id>
+    <name>Cape Town</name>
+    <country>South Africa</country>
+    <description>Cape Town is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Iconic tower</name>
+        <description>Iconic tower and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Cultural market</name>
+        <description>Cultural market and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>River cruise</name>
+        <description>River cruise and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>April to June</bestTime>
+  </city>
+  <city>
+    <id>23</id>
+    <name>Cairo</name>
+    <country>Egypt</country>
+    <description>Cairo is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Botanical garden</name>
+        <description>Botanical garden and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Major cathedral</name>
+        <description>Major cathedral and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Local theatre</name>
+        <description>Local theatre and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>March to May</bestTime>
+  </city>
+  <city>
+    <id>24</id>
+    <name>Mexico City</name>
+    <country>Mexico</country>
+    <description>Mexico City is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Ancient ruins</name>
+        <description>Ancient ruins and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Botanical garden</name>
+        <description>Botanical garden and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Iconic tower</name>
+        <description>Iconic tower and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>Year-round</bestTime>
+  </city>
+  <city>
+    <id>25</id>
+    <name>Sao Paulo</name>
+    <country>Brazil</country>
+    <description>Sao Paulo is a major destination known for its culture, food, and attractions.</description>
+    <attractions>
+      <attraction>
+        <name>Local theatre</name>
+        <description>Local theatre and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Central park</name>
+        <description>Central park and popular local spots.</description>
+      </attraction>
+      <attraction>
+        <name>Iconic tower</name>
+        <description>Iconic tower and popular local spots.</description>
+      </attraction>
+    </attractions>
+    <bestTime>November to March</bestTime>
+  </city>
+</cities>

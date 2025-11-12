@@ -1,0 +1,6589 @@
+<hotels>
+  <hotel>
+    <id>1</id>
+    <name>Heritage Paris Suites</name>
+    <city>Paris</city>
+    <price>219</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>57.924467</lat>
+      <lon>109.816488</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>2</id>
+    <name>Heritage Paris Suites</name>
+    <city>Paris</city>
+    <price>235</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>Bar</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-64.283114</lat>
+      <lon>-129.733085</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>3</id>
+    <name>Continental Paris Hostel</name>
+    <city>Paris</city>
+    <price>137</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-1.16715</lat>
+      <lon>92.081577</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>4</id>
+    <name>Garden Paris Hotel</name>
+    <city>Paris</city>
+    <price>189</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-44.745458</lat>
+      <lon>19.161323</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>5</id>
+    <name>Grand Paris Lodge</name>
+    <city>Paris</city>
+    <price>173</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-61.531604</lat>
+      <lon>-178.831686</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>6</id>
+    <name>Continental Paris Lodge</name>
+    <city>Paris</city>
+    <price>177</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>19.614638</lat>
+      <lon>-124.977863</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>7</id>
+    <name>Harbor Paris Inn</name>
+    <city>Paris</city>
+    <price>135</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-86.494186</lat>
+      <lon>154.475502</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>8</id>
+    <name>Imperial Paris Residence</name>
+    <city>Paris</city>
+    <price>187</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>56.884186</lat>
+      <lon>172.074418</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>9</id>
+    <name>Urban Paris Residence</name>
+    <city>Paris</city>
+    <price>208</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>83.585323</lat>
+      <lon>154.408857</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>10</id>
+    <name>Harbor Paris Lodge</name>
+    <city>Paris</city>
+    <price>164</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-45.37699</lat>
+      <lon>-156.950677</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>11</id>
+    <name>Grand Paris Hostel</name>
+    <city>Paris</city>
+    <price>146</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-48.790479</lat>
+      <lon>145.951205</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>12</id>
+    <name>Garden Paris Suites</name>
+    <city>Paris</city>
+    <price>198</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-4.86487</lat>
+      <lon>-33.458414</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>13</id>
+    <name>Royal Paris Hotel</name>
+    <city>Paris</city>
+    <price>166</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-28.925531</lat>
+      <lon>130.202113</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>14</id>
+    <name>Plaza Paris Inn</name>
+    <city>Paris</city>
+    <price>191</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>55.444004</lat>
+      <lon>128.148081</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>15</id>
+    <name>Royal Paris Hotel</name>
+    <city>Paris</city>
+    <price>161</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-16.84547</lat>
+      <lon>-6.71097</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>16</id>
+    <name>Garden Tokyo Resort</name>
+    <city>Tokyo</city>
+    <price>161</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-38.655139</lat>
+      <lon>70.772941</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>17</id>
+    <name>Continental Tokyo Residence</name>
+    <city>Tokyo</city>
+    <price>116</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>14.252452</lat>
+      <lon>15.190272</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>18</id>
+    <name>Continental Tokyo Suites</name>
+    <city>Tokyo</city>
+    <price>178</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-77.66616</lat>
+      <lon>-155.534089</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>19</id>
+    <name>Garden Tokyo Inn</name>
+    <city>Tokyo</city>
+    <price>106</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-14.539515</lat>
+      <lon>30.122024</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>20</id>
+    <name>Urban Tokyo Suites</name>
+    <city>Tokyo</city>
+    <price>164</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-7.699577</lat>
+      <lon>154.446599</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>21</id>
+    <name>Imperial Tokyo Hotel</name>
+    <city>Tokyo</city>
+    <price>181</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>1.059245</lat>
+      <lon>-132.315635</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>22</id>
+    <name>Comfort Tokyo Hotel</name>
+    <city>Tokyo</city>
+    <price>166</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-88.591841</lat>
+      <lon>114.157489</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>23</id>
+    <name>Elite Tokyo Lodge</name>
+    <city>Tokyo</city>
+    <price>187</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-39.283871</lat>
+      <lon>-104.173324</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>24</id>
+    <name>Comfort Tokyo Inn</name>
+    <city>Tokyo</city>
+    <price>133</price>
+    <rating>3.5</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-89.361776</lat>
+      <lon>97.60292</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>25</id>
+    <name>Metro Tokyo Suites</name>
+    <city>Tokyo</city>
+    <price>163</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-83.514935</lat>
+      <lon>-47.082246</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>26</id>
+    <name>Urban Tokyo Inn</name>
+    <city>Tokyo</city>
+    <price>144</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-26.337846</lat>
+      <lon>21.558067</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>27</id>
+    <name>Garden Tokyo Resort</name>
+    <city>Tokyo</city>
+    <price>187</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-57.715081</lat>
+      <lon>152.815426</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>28</id>
+    <name>Harbor Tokyo Resort</name>
+    <city>Tokyo</city>
+    <price>164</price>
+    <rating>3.4</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>66.990021</lat>
+      <lon>129.09357</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>29</id>
+    <name>Plaza Tokyo Inn</name>
+    <city>Tokyo</city>
+    <price>160</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-30.912849</lat>
+      <lon>131.167059</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>30</id>
+    <name>Harbor Tokyo Suites</name>
+    <city>Tokyo</city>
+    <price>134</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-83.113704</lat>
+      <lon>34.765652</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>31</id>
+    <name>Comfort New York Lodge</name>
+    <city>New York</city>
+    <price>207</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-44.149949</lat>
+      <lon>75.162702</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>32</id>
+    <name>Grand New York Hostel</name>
+    <city>New York</city>
+    <price>233</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>22.167974</lat>
+      <lon>58.819491</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>33</id>
+    <name>Royal New York Lodge</name>
+    <city>New York</city>
+    <price>229</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-14.31966</lat>
+      <lon>158.530921</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>34</id>
+    <name>Metro New York Lodge</name>
+    <city>New York</city>
+    <price>234</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-52.167117</lat>
+      <lon>102.873178</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>35</id>
+    <name>Park New York Lodge</name>
+    <city>New York</city>
+    <price>186</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-38.918447</lat>
+      <lon>58.987381</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>36</id>
+    <name>Park New York Suites</name>
+    <city>New York</city>
+    <price>262</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+      <facility>Pool</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-63.476287</lat>
+      <lon>-163.363061</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>37</id>
+    <name>Luxe New York Hostel</name>
+    <city>New York</city>
+    <price>207</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-46.082801</lat>
+      <lon>56.180884</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>38</id>
+    <name>Grand New York Residence</name>
+    <city>New York</city>
+    <price>240</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-45.14431</lat>
+      <lon>125.401085</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>39</id>
+    <name>Luxe New York Inn</name>
+    <city>New York</city>
+    <price>214</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>71.497459</lat>
+      <lon>87.715959</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>40</id>
+    <name>Luxe New York Resort</name>
+    <city>New York</city>
+    <price>199</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-76.052996</lat>
+      <lon>-77.137866</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>41</id>
+    <name>Elite New York Suites</name>
+    <city>New York</city>
+    <price>184</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>37.155446</lat>
+      <lon>-156.877614</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>42</id>
+    <name>Heritage New York Suites</name>
+    <city>New York</city>
+    <price>170</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>64.211766</lat>
+      <lon>95.614047</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>43</id>
+    <name>Heritage New York Resort</name>
+    <city>New York</city>
+    <price>228</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-40.871644</lat>
+      <lon>-5.168882</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>44</id>
+    <name>Heritage New York Suites</name>
+    <city>New York</city>
+    <price>174</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-85.146039</lat>
+      <lon>-38.152708</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>45</id>
+    <name>Park New York Lodge</name>
+    <city>New York</city>
+    <price>242</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-21.761304</lat>
+      <lon>-103.802298</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>46</id>
+    <name>Comfort London Suites</name>
+    <city>London</city>
+    <price>172</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-49.64001</lat>
+      <lon>-155.297387</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>47</id>
+    <name>Metro London Hotel</name>
+    <city>London</city>
+    <price>172</price>
+    <rating>3.2</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-67.280225</lat>
+      <lon>61.005184</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>48</id>
+    <name>Park London Inn</name>
+    <city>London</city>
+    <price>151</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>83.649739</lat>
+      <lon>-141.08445</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>49</id>
+    <name>Grand London Suites</name>
+    <city>London</city>
+    <price>120</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>49.046559</lat>
+      <lon>126.105566</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>50</id>
+    <name>Park London Residence</name>
+    <city>London</city>
+    <price>223</price>
+    <rating>5.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>29.073841</lat>
+      <lon>-155.175575</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>51</id>
+    <name>Metro London Suites</name>
+    <city>London</city>
+    <price>197</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-58.295347</lat>
+      <lon>7.828829</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>52</id>
+    <name>Metro London Suites</name>
+    <city>London</city>
+    <price>127</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Bar</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Gym</facility>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-45.81087</lat>
+      <lon>156.463876</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>53</id>
+    <name>Elite London Resort</name>
+    <city>London</city>
+    <price>171</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-51.818427</lat>
+      <lon>107.219648</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>54</id>
+    <name>Comfort London Suites</name>
+    <city>London</city>
+    <price>199</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-46.555911</lat>
+      <lon>-33.685875</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>55</id>
+    <name>Urban London Residence</name>
+    <city>London</city>
+    <price>172</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>34.521688</lat>
+      <lon>-69.765829</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>56</id>
+    <name>Park London Suites</name>
+    <city>London</city>
+    <price>139</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-34.807862</lat>
+      <lon>-97.006305</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>57</id>
+    <name>Continental London Inn</name>
+    <city>London</city>
+    <price>153</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>40.4253</lat>
+      <lon>171.578528</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>58</id>
+    <name>Urban London Hostel</name>
+    <city>London</city>
+    <price>168</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-35.591834</lat>
+      <lon>74.886655</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>59</id>
+    <name>Central London Suites</name>
+    <city>London</city>
+    <price>178</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>13.33156</lat>
+      <lon>-11.0171</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>60</id>
+    <name>Luxe London Suites</name>
+    <city>London</city>
+    <price>173</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>23.300227</lat>
+      <lon>-160.700733</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>61</id>
+    <name>Central Dubai Residence</name>
+    <city>Dubai</city>
+    <price>194</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>49.624837</lat>
+      <lon>-43.063911</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>62</id>
+    <name>Imperial Dubai Resort</name>
+    <city>Dubai</city>
+    <price>207</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-52.598177</lat>
+      <lon>-104.03093</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>63</id>
+    <name>Metro Dubai Hotel</name>
+    <city>Dubai</city>
+    <price>231</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-8.909333</lat>
+      <lon>33.77203</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>64</id>
+    <name>Elite Dubai Hotel</name>
+    <city>Dubai</city>
+    <price>226</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-69.340266</lat>
+      <lon>-99.068598</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>65</id>
+    <name>Central Dubai Suites</name>
+    <city>Dubai</city>
+    <price>226</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-10.952379</lat>
+      <lon>-11.268731</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>66</id>
+    <name>Elite Dubai Lodge</name>
+    <city>Dubai</city>
+    <price>198</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-31.982115</lat>
+      <lon>-89.867555</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>67</id>
+    <name>Royal Dubai Inn</name>
+    <city>Dubai</city>
+    <price>281</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-82.758299</lat>
+      <lon>92.256779</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>68</id>
+    <name>Luxe Dubai Hostel</name>
+    <city>Dubai</city>
+    <price>177</price>
+    <rating>3.5</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-5.398129</lat>
+      <lon>-32.994686</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>69</id>
+    <name>Comfort Dubai Lodge</name>
+    <city>Dubai</city>
+    <price>235</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-74.149237</lat>
+      <lon>-89.136414</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>70</id>
+    <name>Royal Dubai Residence</name>
+    <city>Dubai</city>
+    <price>187</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-15.615437</lat>
+      <lon>-112.470285</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>71</id>
+    <name>Comfort Dubai Hostel</name>
+    <city>Dubai</city>
+    <price>222</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-66.417619</lat>
+      <lon>-76.309508</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>72</id>
+    <name>Imperial Dubai Lodge</name>
+    <city>Dubai</city>
+    <price>212</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-87.538596</lat>
+      <lon>-33.123353</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>73</id>
+    <name>Plaza Dubai Residence</name>
+    <city>Dubai</city>
+    <price>251</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>77.877551</lat>
+      <lon>-74.929838</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>74</id>
+    <name>Continental Dubai Suites</name>
+    <city>Dubai</city>
+    <price>187</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>75.936267</lat>
+      <lon>2.966721</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>75</id>
+    <name>Imperial Dubai Inn</name>
+    <city>Dubai</city>
+    <price>237</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-36.259947</lat>
+      <lon>31.29758</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>76</id>
+    <name>Metro Rome Resort</name>
+    <city>Rome</city>
+    <price>155</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>77.913406</lat>
+      <lon>133.056606</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>77</id>
+    <name>Continental Rome Inn</name>
+    <city>Rome</city>
+    <price>126</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>52.630859</lat>
+      <lon>54.726841</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>78</id>
+    <name>Central Rome Resort</name>
+    <city>Rome</city>
+    <price>151</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-87.237432</lat>
+      <lon>-128.10405</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>79</id>
+    <name>Garden Rome Lodge</name>
+    <city>Rome</city>
+    <price>148</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>63.421441</lat>
+      <lon>129.363186</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>80</id>
+    <name>Heritage Rome Suites</name>
+    <city>Rome</city>
+    <price>109</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>33.191923</lat>
+      <lon>-76.543559</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>81</id>
+    <name>Plaza Rome Lodge</name>
+    <city>Rome</city>
+    <price>189</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>72.616331</lat>
+      <lon>-163.443251</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>82</id>
+    <name>Harbor Rome Hotel</name>
+    <city>Rome</city>
+    <price>135</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-59.402943</lat>
+      <lon>-151.571394</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>83</id>
+    <name>Garden Rome Resort</name>
+    <city>Rome</city>
+    <price>129</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-44.041193</lat>
+      <lon>-176.616925</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>84</id>
+    <name>Harbor Rome Resort</name>
+    <city>Rome</city>
+    <price>166</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>25.008966</lat>
+      <lon>-27.248782</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>85</id>
+    <name>Elite Rome Resort</name>
+    <city>Rome</city>
+    <price>148</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-36.74297</lat>
+      <lon>71.740469</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>86</id>
+    <name>Grand Rome Residence</name>
+    <city>Rome</city>
+    <price>131</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>49.633376</lat>
+      <lon>-97.157379</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>87</id>
+    <name>Harbor Rome Suites</name>
+    <city>Rome</city>
+    <price>143</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-34.392081</lat>
+      <lon>-21.303652</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>88</id>
+    <name>Park Rome Suites</name>
+    <city>Rome</city>
+    <price>139</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>51.572306</lat>
+      <lon>135.525815</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>89</id>
+    <name>Comfort Rome Hostel</name>
+    <city>Rome</city>
+    <price>123</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>54.761857</lat>
+      <lon>-11.4007</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>90</id>
+    <name>Royal Rome Inn</name>
+    <city>Rome</city>
+    <price>140</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>6.583015</lat>
+      <lon>-16.27703</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>91</id>
+    <name>Metro Barcelona Lodge</name>
+    <city>Barcelona</city>
+    <price>118</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>21.518436</lat>
+      <lon>159.540889</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>92</id>
+    <name>Comfort Barcelona Hostel</name>
+    <city>Barcelona</city>
+    <price>131</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>80.327076</lat>
+      <lon>-70.42875</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>93</id>
+    <name>Luxe Barcelona Hotel</name>
+    <city>Barcelona</city>
+    <price>163</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-14.557184</lat>
+      <lon>87.216845</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>94</id>
+    <name>Central Barcelona Resort</name>
+    <city>Barcelona</city>
+    <price>109</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>81.099931</lat>
+      <lon>127.96207</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>95</id>
+    <name>Royal Barcelona Lodge</name>
+    <city>Barcelona</city>
+    <price>102</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>80.821942</lat>
+      <lon>116.708789</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>96</id>
+    <name>Royal Barcelona Lodge</name>
+    <city>Barcelona</city>
+    <price>137</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>87.987763</lat>
+      <lon>103.312116</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>97</id>
+    <name>Plaza Barcelona Hotel</name>
+    <city>Barcelona</city>
+    <price>142</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-40.090528</lat>
+      <lon>174.250127</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>98</id>
+    <name>Central Barcelona Hostel</name>
+    <city>Barcelona</city>
+    <price>130</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>52.19724</lat>
+      <lon>-94.344622</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>99</id>
+    <name>Comfort Barcelona Hotel</name>
+    <city>Barcelona</city>
+    <price>133</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-24.832985</lat>
+      <lon>33.719766</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>100</id>
+    <name>Luxe Barcelona Hostel</name>
+    <city>Barcelona</city>
+    <price>135</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>62.513738</lat>
+      <lon>-26.541497</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>101</id>
+    <name>Royal Barcelona Resort</name>
+    <city>Barcelona</city>
+    <price>125</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-78.177198</lat>
+      <lon>-80.99424</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>102</id>
+    <name>Metro Barcelona Hostel</name>
+    <city>Barcelona</city>
+    <price>113</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>52.757297</lat>
+      <lon>-138.810934</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>103</id>
+    <name>Metro Barcelona Lodge</name>
+    <city>Barcelona</city>
+    <price>148</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-28.992309</lat>
+      <lon>-16.740395</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>104</id>
+    <name>Heritage Barcelona Lodge</name>
+    <city>Barcelona</city>
+    <price>147</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>59.71894</lat>
+      <lon>-146.437163</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>105</id>
+    <name>Royal Barcelona Lodge</name>
+    <city>Barcelona</city>
+    <price>127</price>
+    <rating>3.5</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-30.663723</lat>
+      <lon>-135.996737</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>106</id>
+    <name>Comfort Sydney Residence</name>
+    <city>Sydney</city>
+    <price>140</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-26.703687</lat>
+      <lon>28.050667</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>107</id>
+    <name>Plaza Sydney Inn</name>
+    <city>Sydney</city>
+    <price>151</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-69.320644</lat>
+      <lon>-79.715444</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>108</id>
+    <name>Plaza Sydney Residence</name>
+    <city>Sydney</city>
+    <price>132</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-84.788427</lat>
+      <lon>-81.62266</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>109</id>
+    <name>Harbor Sydney Suites</name>
+    <city>Sydney</city>
+    <price>180</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-64.462562</lat>
+      <lon>47.941925</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>110</id>
+    <name>Grand Sydney Hotel</name>
+    <city>Sydney</city>
+    <price>160</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-31.611079</lat>
+      <lon>158.906673</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>111</id>
+    <name>Park Sydney Hotel</name>
+    <city>Sydney</city>
+    <price>170</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-10.239665</lat>
+      <lon>-27.354682</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>112</id>
+    <name>Park Sydney Resort</name>
+    <city>Sydney</city>
+    <price>146</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-39.015635</lat>
+      <lon>64.255052</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>113</id>
+    <name>Luxe Sydney Hostel</name>
+    <city>Sydney</city>
+    <price>156</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>48.122915</lat>
+      <lon>95.097922</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>114</id>
+    <name>Elite Sydney Suites</name>
+    <city>Sydney</city>
+    <price>181</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>10.570242</lat>
+      <lon>60.497342</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>115</id>
+    <name>Comfort Sydney Hotel</name>
+    <city>Sydney</city>
+    <price>128</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-17.203881</lat>
+      <lon>50.451001</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>116</id>
+    <name>Elite Sydney Hotel</name>
+    <city>Sydney</city>
+    <price>108</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-11.39188</lat>
+      <lon>-141.889272</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>117</id>
+    <name>Heritage Sydney Hostel</name>
+    <city>Sydney</city>
+    <price>152</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-76.251712</lat>
+      <lon>47.96088</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>118</id>
+    <name>Urban Sydney Hostel</name>
+    <city>Sydney</city>
+    <price>174</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-63.640041</lat>
+      <lon>-108.982151</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>119</id>
+    <name>Park Sydney Inn</name>
+    <city>Sydney</city>
+    <price>162</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>32.604026</lat>
+      <lon>137.537336</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>120</id>
+    <name>Metro Sydney Lodge</name>
+    <city>Sydney</city>
+    <price>181</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>23.649322</lat>
+      <lon>106.678684</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>121</id>
+    <name>Park Singapore Hotel</name>
+    <city>Singapore</city>
+    <price>193</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>26.039965</lat>
+      <lon>171.852672</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>122</id>
+    <name>Royal Singapore Hostel</name>
+    <city>Singapore</city>
+    <price>175</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-32.125183</lat>
+      <lon>-8.77355</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>123</id>
+    <name>Central Singapore Hotel</name>
+    <city>Singapore</city>
+    <price>148</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-45.40613</lat>
+      <lon>-22.407021</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>124</id>
+    <name>Luxe Singapore Hostel</name>
+    <city>Singapore</city>
+    <price>183</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>52.060848</lat>
+      <lon>53.029929</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>125</id>
+    <name>Royal Singapore Suites</name>
+    <city>Singapore</city>
+    <price>237</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-75.329642</lat>
+      <lon>58.900358</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>126</id>
+    <name>Imperial Singapore Suites</name>
+    <city>Singapore</city>
+    <price>184</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>52.499152</lat>
+      <lon>112.746522</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>127</id>
+    <name>Metro Singapore Lodge</name>
+    <city>Singapore</city>
+    <price>223</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>1.527928</lat>
+      <lon>-173.437006</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>128</id>
+    <name>Elite Singapore Inn</name>
+    <city>Singapore</city>
+    <price>226</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>61.99711</lat>
+      <lon>-143.589325</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>129</id>
+    <name>Harbor Singapore Hostel</name>
+    <city>Singapore</city>
+    <price>232</price>
+    <rating>3.5</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-66.411173</lat>
+      <lon>-44.380847</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>130</id>
+    <name>Central Singapore Inn</name>
+    <city>Singapore</city>
+    <price>225</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-24.426105</lat>
+      <lon>79.050843</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>131</id>
+    <name>Luxe Singapore Hostel</name>
+    <city>Singapore</city>
+    <price>189</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-55.077088</lat>
+      <lon>64.190457</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>132</id>
+    <name>Park Singapore Resort</name>
+    <city>Singapore</city>
+    <price>176</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>18.839421</lat>
+      <lon>134.280691</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>133</id>
+    <name>Grand Singapore Lodge</name>
+    <city>Singapore</city>
+    <price>171</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-38.688657</lat>
+      <lon>94.722059</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>134</id>
+    <name>Elite Singapore Resort</name>
+    <city>Singapore</city>
+    <price>214</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-80.41376</lat>
+      <lon>0.722561</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>135</id>
+    <name>Plaza Singapore Resort</name>
+    <city>Singapore</city>
+    <price>229</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>52.448515</lat>
+      <lon>-130.464148</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>136</id>
+    <name>Elite Bangkok Residence</name>
+    <city>Bangkok</city>
+    <price>65</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-51.182146</lat>
+      <lon>-126.172937</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>137</id>
+    <name>Continental Bangkok Hostel</name>
+    <city>Bangkok</city>
+    <price>84</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-14.431402</lat>
+      <lon>105.803679</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>138</id>
+    <name>Luxe Bangkok Hotel</name>
+    <city>Bangkok</city>
+    <price>112</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-46.451136</lat>
+      <lon>-128.312338</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>139</id>
+    <name>Heritage Bangkok Hotel</name>
+    <city>Bangkok</city>
+    <price>82</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>81.612662</lat>
+      <lon>15.869506</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>140</id>
+    <name>Harbor Bangkok Hostel</name>
+    <city>Bangkok</city>
+    <price>77</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-87.076398</lat>
+      <lon>103.867206</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>141</id>
+    <name>Comfort Bangkok Inn</name>
+    <city>Bangkok</city>
+    <price>88</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>56.431596</lat>
+      <lon>-116.967914</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>142</id>
+    <name>Harbor Bangkok Lodge</name>
+    <city>Bangkok</city>
+    <price>70</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-37.180337</lat>
+      <lon>-164.229741</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>143</id>
+    <name>Plaza Bangkok Hotel</name>
+    <city>Bangkok</city>
+    <price>85</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-25.744648</lat>
+      <lon>101.102964</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>144</id>
+    <name>Garden Bangkok Lodge</name>
+    <city>Bangkok</city>
+    <price>87</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>85.270245</lat>
+      <lon>-1.366838</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>145</id>
+    <name>Luxe Bangkok Suites</name>
+    <city>Bangkok</city>
+    <price>105</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-12.490713</lat>
+      <lon>178.235339</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>146</id>
+    <name>Central Bangkok Hostel</name>
+    <city>Bangkok</city>
+    <price>88</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-60.003941</lat>
+      <lon>-20.192983</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>147</id>
+    <name>Luxe Bangkok Hotel</name>
+    <city>Bangkok</city>
+    <price>86</price>
+    <rating>3.3</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>2.355484</lat>
+      <lon>89.963274</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>148</id>
+    <name>Central Bangkok Hotel</name>
+    <city>Bangkok</city>
+    <price>102</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-21.086208</lat>
+      <lon>24.208071</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>149</id>
+    <name>Park Bangkok Inn</name>
+    <city>Bangkok</city>
+    <price>76</price>
+    <rating>3.3</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-18.353872</lat>
+      <lon>53.841865</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>150</id>
+    <name>Plaza Bangkok Hotel</name>
+    <city>Bangkok</city>
+    <price>99</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>89.34572</lat>
+      <lon>-77.192324</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>151</id>
+    <name>Imperial Istanbul Resort</name>
+    <city>Istanbul</city>
+    <price>113</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>89.507233</lat>
+      <lon>111.784759</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>152</id>
+    <name>Garden Istanbul Suites</name>
+    <city>Istanbul</city>
+    <price>97</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-68.154758</lat>
+      <lon>-107.647066</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>153</id>
+    <name>Central Istanbul Inn</name>
+    <city>Istanbul</city>
+    <price>111</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-34.327671</lat>
+      <lon>179.854216</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>154</id>
+    <name>Continental Istanbul Resort</name>
+    <city>Istanbul</city>
+    <price>82</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-9.004591</lat>
+      <lon>64.839237</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>155</id>
+    <name>Comfort Istanbul Inn</name>
+    <city>Istanbul</city>
+    <price>131</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>59.650345</lat>
+      <lon>6.516768</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>156</id>
+    <name>Elite Istanbul Inn</name>
+    <city>Istanbul</city>
+    <price>130</price>
+    <rating>5.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-44.891044</lat>
+      <lon>48.620553</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>157</id>
+    <name>Urban Istanbul Suites</name>
+    <city>Istanbul</city>
+    <price>120</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>16.52552</lat>
+      <lon>29.03274</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>158</id>
+    <name>Central Istanbul Lodge</name>
+    <city>Istanbul</city>
+    <price>85</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>80.738434</lat>
+      <lon>97.568053</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>159</id>
+    <name>Elite Istanbul Lodge</name>
+    <city>Istanbul</city>
+    <price>115</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-37.859102</lat>
+      <lon>164.394061</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>160</id>
+    <name>Luxe Istanbul Inn</name>
+    <city>Istanbul</city>
+    <price>118</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-15.188086</lat>
+      <lon>-12.800823</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>161</id>
+    <name>Comfort Istanbul Hostel</name>
+    <city>Istanbul</city>
+    <price>130</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>2.696424</lat>
+      <lon>-141.773784</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>162</id>
+    <name>Plaza Istanbul Resort</name>
+    <city>Istanbul</city>
+    <price>123</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>65.549493</lat>
+      <lon>-29.471492</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>163</id>
+    <name>Garden Istanbul Inn</name>
+    <city>Istanbul</city>
+    <price>125</price>
+    <rating>3.3</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-0.223252</lat>
+      <lon>-68.925426</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>164</id>
+    <name>Grand Istanbul Hotel</name>
+    <city>Istanbul</city>
+    <price>128</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-80.902727</lat>
+      <lon>-1.838087</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>165</id>
+    <name>Imperial Istanbul Residence</name>
+    <city>Istanbul</city>
+    <price>99</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>68.842032</lat>
+      <lon>81.902903</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>166</id>
+    <name>Harbor Berlin Resort</name>
+    <city>Berlin</city>
+    <price>108</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-20.457212</lat>
+      <lon>-17.872423</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>167</id>
+    <name>Urban Berlin Suites</name>
+    <city>Berlin</city>
+    <price>131</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-22.824299</lat>
+      <lon>175.243559</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>168</id>
+    <name>Urban Berlin Suites</name>
+    <city>Berlin</city>
+    <price>120</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-30.052673</lat>
+      <lon>-9.452106</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>169</id>
+    <name>Luxe Berlin Inn</name>
+    <city>Berlin</city>
+    <price>103</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>16.870438</lat>
+      <lon>2.633395</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>170</id>
+    <name>Urban Berlin Hostel</name>
+    <city>Berlin</city>
+    <price>97</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-34.61799</lat>
+      <lon>143.556158</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>171</id>
+    <name>Garden Berlin Lodge</name>
+    <city>Berlin</city>
+    <price>103</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>15.03419</lat>
+      <lon>-118.615658</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>172</id>
+    <name>Metro Berlin Lodge</name>
+    <city>Berlin</city>
+    <price>95</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-55.658821</lat>
+      <lon>-21.226116</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>173</id>
+    <name>Heritage Berlin Inn</name>
+    <city>Berlin</city>
+    <price>110</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-31.491084</lat>
+      <lon>58.401648</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>174</id>
+    <name>Urban Berlin Resort</name>
+    <city>Berlin</city>
+    <price>116</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>82.320731</lat>
+      <lon>-79.557697</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>175</id>
+    <name>Elite Berlin Inn</name>
+    <city>Berlin</city>
+    <price>168</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-27.215429</lat>
+      <lon>156.132135</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>176</id>
+    <name>Harbor Berlin Lodge</name>
+    <city>Berlin</city>
+    <price>119</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>81.956469</lat>
+      <lon>-151.549403</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>177</id>
+    <name>Imperial Berlin Resort</name>
+    <city>Berlin</city>
+    <price>103</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>35.310834</lat>
+      <lon>-130.581736</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>178</id>
+    <name>Park Berlin Lodge</name>
+    <city>Berlin</city>
+    <price>109</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-15.605754</lat>
+      <lon>78.2489</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>179</id>
+    <name>Royal Berlin Lodge</name>
+    <city>Berlin</city>
+    <price>120</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>27.096965</lat>
+      <lon>92.127981</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>180</id>
+    <name>Elite Berlin Suites</name>
+    <city>Berlin</city>
+    <price>119</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>6.32741</lat>
+      <lon>80.322364</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>181</id>
+    <name>Imperial Los Angeles Hotel</name>
+    <city>Los Angeles</city>
+    <price>194</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>78.589574</lat>
+      <lon>166.367297</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>182</id>
+    <name>Imperial Los Angeles Suites</name>
+    <city>Los Angeles</city>
+    <price>183</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>88.037905</lat>
+      <lon>15.588174</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>183</id>
+    <name>Luxe Los Angeles Inn</name>
+    <city>Los Angeles</city>
+    <price>198</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>26.691361</lat>
+      <lon>78.695342</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>184</id>
+    <name>Grand Los Angeles Lodge</name>
+    <city>Los Angeles</city>
+    <price>168</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>2.750519</lat>
+      <lon>-148.774403</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>185</id>
+    <name>Metro Los Angeles Hotel</name>
+    <city>Los Angeles</city>
+    <price>186</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-9.587606</lat>
+      <lon>-83.882042</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>186</id>
+    <name>Comfort Los Angeles Suites</name>
+    <city>Los Angeles</city>
+    <price>149</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-6.228902</lat>
+      <lon>-122.501943</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>187</id>
+    <name>Metro Los Angeles Hostel</name>
+    <city>Los Angeles</city>
+    <price>230</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-50.556852</lat>
+      <lon>-131.915238</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>188</id>
+    <name>Central Los Angeles Resort</name>
+    <city>Los Angeles</city>
+    <price>179</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-45.456223</lat>
+      <lon>91.706238</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>189</id>
+    <name>Garden Los Angeles Residence</name>
+    <city>Los Angeles</city>
+    <price>206</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>13.086301</lat>
+      <lon>-126.053143</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>190</id>
+    <name>Comfort Los Angeles Residence</name>
+    <city>Los Angeles</city>
+    <price>167</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>71.800083</lat>
+      <lon>-19.626231</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>191</id>
+    <name>Grand Los Angeles Resort</name>
+    <city>Los Angeles</city>
+    <price>199</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>40.190414</lat>
+      <lon>-37.458464</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>192</id>
+    <name>Garden Los Angeles Hotel</name>
+    <city>Los Angeles</city>
+    <price>179</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>7.409431</lat>
+      <lon>-158.307973</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>193</id>
+    <name>Imperial Los Angeles Hotel</name>
+    <city>Los Angeles</city>
+    <price>210</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>88.714188</lat>
+      <lon>-42.307337</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>194</id>
+    <name>Garden Los Angeles Resort</name>
+    <city>Los Angeles</city>
+    <price>151</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>88.71242</lat>
+      <lon>-38.498893</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>195</id>
+    <name>Central Los Angeles Lodge</name>
+    <city>Los Angeles</city>
+    <price>231</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-13.656955</lat>
+      <lon>-43.460472</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>196</id>
+    <name>Plaza San Francisco Inn</name>
+    <city>San Francisco</city>
+    <price>201</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>20.686177</lat>
+      <lon>157.045655</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>197</id>
+    <name>Imperial San Francisco Hotel</name>
+    <city>San Francisco</city>
+    <price>221</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-45.947853</lat>
+      <lon>-164.074777</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>198</id>
+    <name>Luxe San Francisco Inn</name>
+    <city>San Francisco</city>
+    <price>166</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-47.850927</lat>
+      <lon>149.902932</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>199</id>
+    <name>Park San Francisco Suites</name>
+    <city>San Francisco</city>
+    <price>170</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-15.559163</lat>
+      <lon>-80.944589</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>200</id>
+    <name>Urban San Francisco Hostel</name>
+    <city>San Francisco</city>
+    <price>273</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>4.403351</lat>
+      <lon>70.671027</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>201</id>
+    <name>Heritage San Francisco Inn</name>
+    <city>San Francisco</city>
+    <price>214</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>11.229471</lat>
+      <lon>168.403028</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>202</id>
+    <name>Urban San Francisco Hostel</name>
+    <city>San Francisco</city>
+    <price>236</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>62.484009</lat>
+      <lon>-146.712961</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>203</id>
+    <name>Continental San Francisco Residence</name>
+    <city>San Francisco</city>
+    <price>230</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>40.374943</lat>
+      <lon>21.186171</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>204</id>
+    <name>Luxe San Francisco Inn</name>
+    <city>San Francisco</city>
+    <price>240</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>44.438261</lat>
+      <lon>91.559067</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>205</id>
+    <name>Imperial San Francisco Inn</name>
+    <city>San Francisco</city>
+    <price>203</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>6.057023</lat>
+      <lon>-50.66656</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>206</id>
+    <name>Elite San Francisco Suites</name>
+    <city>San Francisco</city>
+    <price>181</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>74.57949</lat>
+      <lon>-46.546228</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>207</id>
+    <name>Heritage San Francisco Hotel</name>
+    <city>San Francisco</city>
+    <price>198</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-36.865388</lat>
+      <lon>-109.370958</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>208</id>
+    <name>Plaza San Francisco Resort</name>
+    <city>San Francisco</city>
+    <price>198</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>41.899003</lat>
+      <lon>-53.216579</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>209</id>
+    <name>Central San Francisco Lodge</name>
+    <city>San Francisco</city>
+    <price>200</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>80.13386</lat>
+      <lon>60.557596</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>210</id>
+    <name>Harbor San Francisco Hotel</name>
+    <city>San Francisco</city>
+    <price>166</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>1.031926</lat>
+      <lon>-45.647751</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>211</id>
+    <name>Park Mumbai Lodge</name>
+    <city>Mumbai</city>
+    <price>72</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-86.989293</lat>
+      <lon>79.98938</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>212</id>
+    <name>Urban Mumbai Suites</name>
+    <city>Mumbai</city>
+    <price>102</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-55.45223</lat>
+      <lon>9.524155</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>213</id>
+    <name>Garden Mumbai Suites</name>
+    <city>Mumbai</city>
+    <price>79</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-36.004565</lat>
+      <lon>118.102348</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>214</id>
+    <name>Royal Mumbai Lodge</name>
+    <city>Mumbai</city>
+    <price>97</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-22.109478</lat>
+      <lon>-8.638164</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>215</id>
+    <name>Metro Mumbai Hotel</name>
+    <city>Mumbai</city>
+    <price>79</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-51.94493</lat>
+      <lon>132.522081</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>216</id>
+    <name>Imperial Mumbai Hostel</name>
+    <city>Mumbai</city>
+    <price>76</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>11.431776</lat>
+      <lon>-168.155359</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>217</id>
+    <name>Imperial Mumbai Residence</name>
+    <city>Mumbai</city>
+    <price>68</price>
+    <rating>5.0</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-60.758955</lat>
+      <lon>-93.43001</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>218</id>
+    <name>Garden Mumbai Residence</name>
+    <city>Mumbai</city>
+    <price>60</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-80.334642</lat>
+      <lon>-22.648229</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>219</id>
+    <name>Garden Mumbai Hotel</name>
+    <city>Mumbai</city>
+    <price>69</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-25.953984</lat>
+      <lon>158.811424</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>220</id>
+    <name>Heritage Mumbai Inn</name>
+    <city>Mumbai</city>
+    <price>72</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Gym</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>38.359536</lat>
+      <lon>-150.466317</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>221</id>
+    <name>Central Mumbai Resort</name>
+    <city>Mumbai</city>
+    <price>76</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-9.947544</lat>
+      <lon>94.084737</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>222</id>
+    <name>Royal Mumbai Inn</name>
+    <city>Mumbai</city>
+    <price>91</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>17.647884</lat>
+      <lon>-63.205081</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>223</id>
+    <name>Heritage Mumbai Hotel</name>
+    <city>Mumbai</city>
+    <price>77</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>12.952878</lat>
+      <lon>-118.950148</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>224</id>
+    <name>Heritage Mumbai Inn</name>
+    <city>Mumbai</city>
+    <price>87</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-36.044594</lat>
+      <lon>101.759985</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>225</id>
+    <name>Comfort Mumbai Suites</name>
+    <city>Mumbai</city>
+    <price>98</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-35.161561</lat>
+      <lon>161.576446</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>226</id>
+    <name>Comfort Delhi Residence</name>
+    <city>Delhi</city>
+    <price>56</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-32.280272</lat>
+      <lon>161.020412</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>227</id>
+    <name>Plaza Delhi Resort</name>
+    <city>Delhi</city>
+    <price>59</price>
+    <rating>5.0</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-22.310046</lat>
+      <lon>113.938026</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>228</id>
+    <name>Heritage Delhi Suites</name>
+    <city>Delhi</city>
+    <price>80</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>79.735485</lat>
+      <lon>-104.526577</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>229</id>
+    <name>Harbor Delhi Suites</name>
+    <city>Delhi</city>
+    <price>72</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+      <facility>Pool</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>28.559334</lat>
+      <lon>77.485101</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>230</id>
+    <name>Harbor Delhi Resort</name>
+    <city>Delhi</city>
+    <price>99</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-83.38227</lat>
+      <lon>168.634095</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>231</id>
+    <name>Continental Delhi Residence</name>
+    <city>Delhi</city>
+    <price>55</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-60.059071</lat>
+      <lon>40.564045</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>232</id>
+    <name>Park Delhi Lodge</name>
+    <city>Delhi</city>
+    <price>65</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-50.039806</lat>
+      <lon>88.86709</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>233</id>
+    <name>Urban Delhi Hostel</name>
+    <city>Delhi</city>
+    <price>67</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-27.90587</lat>
+      <lon>-171.157445</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>234</id>
+    <name>Royal Delhi Suites</name>
+    <city>Delhi</city>
+    <price>47</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-33.859738</lat>
+      <lon>-16.080251</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>235</id>
+    <name>Plaza Delhi Hostel</name>
+    <city>Delhi</city>
+    <price>58</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>55.833469</lat>
+      <lon>-138.569304</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>236</id>
+    <name>Garden Delhi Suites</name>
+    <city>Delhi</city>
+    <price>61</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>9.343852</lat>
+      <lon>-60.843724</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>237</id>
+    <name>Heritage Delhi Resort</name>
+    <city>Delhi</city>
+    <price>71</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+      <facility>Bar</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-84.745391</lat>
+      <lon>41.078497</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>238</id>
+    <name>Plaza Delhi Resort</name>
+    <city>Delhi</city>
+    <price>61</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>53.910424</lat>
+      <lon>13.280044</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>239</id>
+    <name>Comfort Delhi Suites</name>
+    <city>Delhi</city>
+    <price>72</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-69.438227</lat>
+      <lon>-53.285427</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>240</id>
+    <name>Luxe Delhi Hostel</name>
+    <city>Delhi</city>
+    <price>77</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-68.784903</lat>
+      <lon>-70.063199</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>241</id>
+    <name>Central Beijing Suites</name>
+    <city>Beijing</city>
+    <price>94</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-2.399361</lat>
+      <lon>13.456537</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>242</id>
+    <name>Imperial Beijing Lodge</name>
+    <city>Beijing</city>
+    <price>108</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-33.375597</lat>
+      <lon>-17.639651</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>243</id>
+    <name>Grand Beijing Residence</name>
+    <city>Beijing</city>
+    <price>99</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>27.552557</lat>
+      <lon>-32.711635</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>244</id>
+    <name>Luxe Beijing Resort</name>
+    <city>Beijing</city>
+    <price>96</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-37.423816</lat>
+      <lon>-81.052949</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>245</id>
+    <name>Urban Beijing Suites</name>
+    <city>Beijing</city>
+    <price>108</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>7.759113</lat>
+      <lon>176.721703</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>246</id>
+    <name>Urban Beijing Residence</name>
+    <city>Beijing</city>
+    <price>101</price>
+    <rating>3.5</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>67.465772</lat>
+      <lon>-168.397058</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>247</id>
+    <name>Elite Beijing Suites</name>
+    <city>Beijing</city>
+    <price>104</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>34.044046</lat>
+      <lon>129.977531</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>248</id>
+    <name>Park Beijing Lodge</name>
+    <city>Beijing</city>
+    <price>81</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>5.810544</lat>
+      <lon>34.868767</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>249</id>
+    <name>Central Beijing Suites</name>
+    <city>Beijing</city>
+    <price>112</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>75.378368</lat>
+      <lon>177.295041</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>250</id>
+    <name>Garden Beijing Lodge</name>
+    <city>Beijing</city>
+    <price>121</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-1.897429</lat>
+      <lon>27.873191</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>251</id>
+    <name>Elite Beijing Lodge</name>
+    <city>Beijing</city>
+    <price>86</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>35.046651</lat>
+      <lon>135.834248</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>252</id>
+    <name>Luxe Beijing Resort</name>
+    <city>Beijing</city>
+    <price>100</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>63.019123</lat>
+      <lon>106.444054</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>253</id>
+    <name>Heritage Beijing Inn</name>
+    <city>Beijing</city>
+    <price>127</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>63.436064</lat>
+      <lon>103.789315</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>254</id>
+    <name>Imperial Beijing Lodge</name>
+    <city>Beijing</city>
+    <price>100</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>88.530883</lat>
+      <lon>-25.992252</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>255</id>
+    <name>Continental Beijing Inn</name>
+    <city>Beijing</city>
+    <price>109</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Gym</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-23.068122</lat>
+      <lon>145.368097</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>256</id>
+    <name>Central Shanghai Hotel</name>
+    <city>Shanghai</city>
+    <price>99</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-89.804465</lat>
+      <lon>-8.349585</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>257</id>
+    <name>Central Shanghai Hostel</name>
+    <city>Shanghai</city>
+    <price>114</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>87.867884</lat>
+      <lon>-27.966984</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>258</id>
+    <name>Central Shanghai Resort</name>
+    <city>Shanghai</city>
+    <price>125</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>68.578019</lat>
+      <lon>-130.633454</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>259</id>
+    <name>Harbor Shanghai Residence</name>
+    <city>Shanghai</city>
+    <price>110</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>19.857463</lat>
+      <lon>-120.918042</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>260</id>
+    <name>Comfort Shanghai Lodge</name>
+    <city>Shanghai</city>
+    <price>116</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-64.797635</lat>
+      <lon>-135.6634</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>261</id>
+    <name>Continental Shanghai Resort</name>
+    <city>Shanghai</city>
+    <price>100</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>9.611394</lat>
+      <lon>36.002832</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>262</id>
+    <name>Park Shanghai Suites</name>
+    <city>Shanghai</city>
+    <price>115</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>44.611855</lat>
+      <lon>-73.604862</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>263</id>
+    <name>Grand Shanghai Residence</name>
+    <city>Shanghai</city>
+    <price>143</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>69.970415</lat>
+      <lon>-175.655876</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>264</id>
+    <name>Comfort Shanghai Suites</name>
+    <city>Shanghai</city>
+    <price>132</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>15.725429</lat>
+      <lon>-175.034367</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>265</id>
+    <name>Plaza Shanghai Hotel</name>
+    <city>Shanghai</city>
+    <price>146</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-17.590066</lat>
+      <lon>50.593424</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>266</id>
+    <name>Urban Shanghai Hostel</name>
+    <city>Shanghai</city>
+    <price>114</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>6.550231</lat>
+      <lon>-39.336659</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>267</id>
+    <name>Metro Shanghai Residence</name>
+    <city>Shanghai</city>
+    <price>123</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-79.57693</lat>
+      <lon>-148.963393</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>268</id>
+    <name>Heritage Shanghai Hotel</name>
+    <city>Shanghai</city>
+    <price>88</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>37.422109</lat>
+      <lon>72.53986</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>269</id>
+    <name>Central Shanghai Resort</name>
+    <city>Shanghai</city>
+    <price>129</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>48.857452</lat>
+      <lon>-169.43175</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>270</id>
+    <name>Harbor Shanghai Resort</name>
+    <city>Shanghai</city>
+    <price>109</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-25.177699</lat>
+      <lon>-0.140398</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>271</id>
+    <name>Park Seoul Inn</name>
+    <city>Seoul</city>
+    <price>120</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-48.887204</lat>
+      <lon>3.176959</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>272</id>
+    <name>Grand Seoul Residence</name>
+    <city>Seoul</city>
+    <price>140</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>54.560788</lat>
+      <lon>77.047489</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>273</id>
+    <name>Metro Seoul Resort</name>
+    <city>Seoul</city>
+    <price>132</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>0.36737</lat>
+      <lon>144.698763</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>274</id>
+    <name>Central Seoul Inn</name>
+    <city>Seoul</city>
+    <price>148</price>
+    <rating>3.1</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Spa</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>9.556451</lat>
+      <lon>-177.131098</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>275</id>
+    <name>Plaza Seoul Suites</name>
+    <city>Seoul</city>
+    <price>115</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>89.601681</lat>
+      <lon>99.318944</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>276</id>
+    <name>Continental Seoul Hostel</name>
+    <city>Seoul</city>
+    <price>131</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>7.478136</lat>
+      <lon>48.939062</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>277</id>
+    <name>Continental Seoul Hotel</name>
+    <city>Seoul</city>
+    <price>131</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-1.434802</lat>
+      <lon>-158.437773</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>278</id>
+    <name>Central Seoul Lodge</name>
+    <city>Seoul</city>
+    <price>129</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>85.419862</lat>
+      <lon>-149.43513</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>279</id>
+    <name>Royal Seoul Hostel</name>
+    <city>Seoul</city>
+    <price>154</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-11.703082</lat>
+      <lon>167.118579</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>280</id>
+    <name>Plaza Seoul Suites</name>
+    <city>Seoul</city>
+    <price>129</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-76.556262</lat>
+      <lon>-107.023455</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>281</id>
+    <name>Harbor Seoul Residence</name>
+    <city>Seoul</city>
+    <price>120</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-68.267387</lat>
+      <lon>-51.016519</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>282</id>
+    <name>Harbor Seoul Inn</name>
+    <city>Seoul</city>
+    <price>109</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>58.749604</lat>
+      <lon>70.876074</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>283</id>
+    <name>Grand Seoul Inn</name>
+    <city>Seoul</city>
+    <price>139</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-18.675997</lat>
+      <lon>-162.377778</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>284</id>
+    <name>Elite Seoul Suites</name>
+    <city>Seoul</city>
+    <price>135</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-71.656677</lat>
+      <lon>105.771507</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>285</id>
+    <name>Royal Seoul Hotel</name>
+    <city>Seoul</city>
+    <price>161</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>33.531347</lat>
+      <lon>157.526963</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>286</id>
+    <name>Royal Toronto Hostel</name>
+    <city>Toronto</city>
+    <price>107</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>72.449295</lat>
+      <lon>-20.364723</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>287</id>
+    <name>Central Toronto Hotel</name>
+    <city>Toronto</city>
+    <price>185</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>76.343711</lat>
+      <lon>-24.063704</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>288</id>
+    <name>Continental Toronto Resort</name>
+    <city>Toronto</city>
+    <price>128</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-9.717942</lat>
+      <lon>-126.492693</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>289</id>
+    <name>Park Toronto Hostel</name>
+    <city>Toronto</city>
+    <price>126</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-21.05725</lat>
+      <lon>-29.075464</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>290</id>
+    <name>Metro Toronto Residence</name>
+    <city>Toronto</city>
+    <price>119</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>8.013205</lat>
+      <lon>-5.515385</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>291</id>
+    <name>Imperial Toronto Hostel</name>
+    <city>Toronto</city>
+    <price>128</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-84.725377</lat>
+      <lon>111.848172</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>292</id>
+    <name>Elite Toronto Hotel</name>
+    <city>Toronto</city>
+    <price>159</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>28.235596</lat>
+      <lon>-84.05028</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>293</id>
+    <name>Garden Toronto Residence</name>
+    <city>Toronto</city>
+    <price>157</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-58.301934</lat>
+      <lon>33.307023</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>294</id>
+    <name>Harbor Toronto Lodge</name>
+    <city>Toronto</city>
+    <price>134</price>
+    <rating>3.4</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>11.449168</lat>
+      <lon>22.719201</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>295</id>
+    <name>Plaza Toronto Residence</name>
+    <city>Toronto</city>
+    <price>196</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>WiFi</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-79.889764</lat>
+      <lon>36.598603</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>296</id>
+    <name>Grand Toronto Hostel</name>
+    <city>Toronto</city>
+    <price>130</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-79.279927</lat>
+      <lon>-126.823673</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>297</id>
+    <name>Continental Toronto Inn</name>
+    <city>Toronto</city>
+    <price>157</price>
+    <rating>3.4</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-35.682272</lat>
+      <lon>-130.877399</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>298</id>
+    <name>Central Toronto Lodge</name>
+    <city>Toronto</city>
+    <price>188</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>29.795701</lat>
+      <lon>113.203525</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>299</id>
+    <name>Heritage Toronto Suites</name>
+    <city>Toronto</city>
+    <price>148</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>63.136254</lat>
+      <lon>97.498941</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>300</id>
+    <name>Park Toronto Hotel</name>
+    <city>Toronto</city>
+    <price>158</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-64.684194</lat>
+      <lon>88.323598</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>301</id>
+    <name>Plaza Vancouver Suites</name>
+    <city>Vancouver</city>
+    <price>174</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-9.606612</lat>
+      <lon>-84.523521</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>302</id>
+    <name>Plaza Vancouver Lodge</name>
+    <city>Vancouver</city>
+    <price>177</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-20.531322</lat>
+      <lon>83.730418</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>303</id>
+    <name>Central Vancouver Resort</name>
+    <city>Vancouver</city>
+    <price>137</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-76.73231</lat>
+      <lon>124.474494</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>304</id>
+    <name>Elite Vancouver Hotel</name>
+    <city>Vancouver</city>
+    <price>135</price>
+    <rating>5.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Parking</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-61.037191</lat>
+      <lon>-152.999128</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>305</id>
+    <name>Imperial Vancouver Hotel</name>
+    <city>Vancouver</city>
+    <price>123</price>
+    <rating>5.0</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-80.359966</lat>
+      <lon>-60.805951</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>306</id>
+    <name>Plaza Vancouver Resort</name>
+    <city>Vancouver</city>
+    <price>147</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-81.06562</lat>
+      <lon>25.837131</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>307</id>
+    <name>Garden Vancouver Resort</name>
+    <city>Vancouver</city>
+    <price>173</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>-85.367575</lat>
+      <lon>-118.500411</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>308</id>
+    <name>Elite Vancouver Hotel</name>
+    <city>Vancouver</city>
+    <price>148</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-23.216306</lat>
+      <lon>-42.679733</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>309</id>
+    <name>Central Vancouver Resort</name>
+    <city>Vancouver</city>
+    <price>185</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>45.402326</lat>
+      <lon>60.288645</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>310</id>
+    <name>Royal Vancouver Lodge</name>
+    <city>Vancouver</city>
+    <price>143</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-14.646227</lat>
+      <lon>12.785188</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>311</id>
+    <name>Garden Vancouver Resort</name>
+    <city>Vancouver</city>
+    <price>144</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>WiFi</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-68.349263</lat>
+      <lon>92.587952</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>312</id>
+    <name>Central Vancouver Inn</name>
+    <city>Vancouver</city>
+    <price>203</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-53.65453</lat>
+      <lon>116.123052</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>313</id>
+    <name>Central Vancouver Residence</name>
+    <city>Vancouver</city>
+    <price>143</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-18.476101</lat>
+      <lon>-62.59435</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>314</id>
+    <name>Elite Vancouver Hostel</name>
+    <city>Vancouver</city>
+    <price>113</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>11.283077</lat>
+      <lon>-143.643441</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>315</id>
+    <name>Elite Vancouver Residence</name>
+    <city>Vancouver</city>
+    <price>139</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>Bar</facility>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-40.425454</lat>
+      <lon>-128.213039</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>316</id>
+    <name>Park Cape Town Lodge</name>
+    <city>Cape Town</city>
+    <price>99</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>71.465645</lat>
+      <lon>-172.71616</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>317</id>
+    <name>Garden Cape Town Residence</name>
+    <city>Cape Town</city>
+    <price>96</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>85.359496</lat>
+      <lon>-20.480179</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>318</id>
+    <name>Garden Cape Town Suites</name>
+    <city>Cape Town</city>
+    <price>98</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>74.417905</lat>
+      <lon>-33.41867</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>319</id>
+    <name>Luxe Cape Town Residence</name>
+    <city>Cape Town</city>
+    <price>86</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>-33.997843</lat>
+      <lon>2.446299</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>320</id>
+    <name>Central Cape Town Residence</name>
+    <city>Cape Town</city>
+    <price>118</price>
+    <rating>3.5</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>60.655802</lat>
+      <lon>-90.183506</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>321</id>
+    <name>Luxe Cape Town Hotel</name>
+    <city>Cape Town</city>
+    <price>120</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>32.611385</lat>
+      <lon>-92.902286</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>322</id>
+    <name>Luxe Cape Town Hostel</name>
+    <city>Cape Town</city>
+    <price>64</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>71.008546</lat>
+      <lon>89.626008</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>323</id>
+    <name>Continental Cape Town Hotel</name>
+    <city>Cape Town</city>
+    <price>97</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>31.985144</lat>
+      <lon>-83.129911</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>324</id>
+    <name>Heritage Cape Town Hostel</name>
+    <city>Cape Town</city>
+    <price>126</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>18.205551</lat>
+      <lon>-176.953058</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>325</id>
+    <name>Elite Cape Town Hostel</name>
+    <city>Cape Town</city>
+    <price>104</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-50.72237</lat>
+      <lon>-71.227767</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>326</id>
+    <name>Urban Cape Town Residence</name>
+    <city>Cape Town</city>
+    <price>86</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>11.062281</lat>
+      <lon>33.758115</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>327</id>
+    <name>Elite Cape Town Suites</name>
+    <city>Cape Town</city>
+    <price>93</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Gym</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>28.101529</lat>
+      <lon>162.787607</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>328</id>
+    <name>Metro Cape Town Suites</name>
+    <city>Cape Town</city>
+    <price>107</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Bar</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>32.536035</lat>
+      <lon>79.661951</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>329</id>
+    <name>Metro Cape Town Resort</name>
+    <city>Cape Town</city>
+    <price>112</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>WiFi</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>38.406472</lat>
+      <lon>67.07452</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>330</id>
+    <name>Metro Cape Town Residence</name>
+    <city>Cape Town</city>
+    <price>65</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-37.11887</lat>
+      <lon>-10.518886</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>331</id>
+    <name>Continental Cairo Suites</name>
+    <city>Cairo</city>
+    <price>58</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-26.048989</lat>
+      <lon>87.915575</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>332</id>
+    <name>Elite Cairo Resort</name>
+    <city>Cairo</city>
+    <price>62</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Gym</facility>
+      <facility>Restaurant</facility>
+      <facility>Breakfast</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-80.338148</lat>
+      <lon>48.382828</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>333</id>
+    <name>Park Cairo Hostel</name>
+    <city>Cairo</city>
+    <price>77</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-36.295964</lat>
+      <lon>-160.537691</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>334</id>
+    <name>Garden Cairo Inn</name>
+    <city>Cairo</city>
+    <price>64</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-75.453936</lat>
+      <lon>-60.253399</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>335</id>
+    <name>Central Cairo Suites</name>
+    <city>Cairo</city>
+    <price>59</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Parking</facility>
+      <facility>Pet Friendly</facility>
+      <facility>AC</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>51.337963</lat>
+      <lon>100.710884</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>336</id>
+    <name>Central Cairo Hostel</name>
+    <city>Cairo</city>
+    <price>51</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Bar</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-22.841747</lat>
+      <lon>-174.932237</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>337</id>
+    <name>Comfort Cairo Residence</name>
+    <city>Cairo</city>
+    <price>63</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>34.834454</lat>
+      <lon>-56.034081</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>338</id>
+    <name>Central Cairo Hotel</name>
+    <city>Cairo</city>
+    <price>51</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-7.933264</lat>
+      <lon>7.303828</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>339</id>
+    <name>Urban Cairo Suites</name>
+    <city>Cairo</city>
+    <price>47</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-60.320968</lat>
+      <lon>146.481925</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>340</id>
+    <name>Harbor Cairo Resort</name>
+    <city>Cairo</city>
+    <price>66</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-59.582746</lat>
+      <lon>-48.027077</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>341</id>
+    <name>Metro Cairo Residence</name>
+    <city>Cairo</city>
+    <price>78</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>27.642171</lat>
+      <lon>-172.892964</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>342</id>
+    <name>Continental Cairo Hotel</name>
+    <city>Cairo</city>
+    <price>52</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>Pool</facility>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>-14.243138</lat>
+      <lon>-143.647255</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>343</id>
+    <name>Urban Cairo Suites</name>
+    <city>Cairo</city>
+    <price>50</price>
+    <rating>3.8</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+    </facilities>
+    <coordinates>
+      <lat>51.256812</lat>
+      <lon>-0.813937</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>344</id>
+    <name>Park Cairo Inn</name>
+    <city>Cairo</city>
+    <price>63</price>
+    <rating>3.5</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Bar</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>-82.906973</lat>
+      <lon>-1.312303</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>345</id>
+    <name>Plaza Cairo Lodge</name>
+    <city>Cairo</city>
+    <price>67</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>73.238408</lat>
+      <lon>120.683579</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>346</id>
+    <name>Metro Mexico City Resort</name>
+    <city>Mexico City</city>
+    <price>93</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Breakfast</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>25.980622</lat>
+      <lon>-15.569555</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>347</id>
+    <name>Elite Mexico City Suites</name>
+    <city>Mexico City</city>
+    <price>84</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Gym</facility>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>-13.320863</lat>
+      <lon>-138.275621</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>348</id>
+    <name>Garden Mexico City Residence</name>
+    <city>Mexico City</city>
+    <price>91</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>-25.645067</lat>
+      <lon>-22.422774</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>349</id>
+    <name>Park Mexico City Suites</name>
+    <city>Mexico City</city>
+    <price>94</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-41.070044</lat>
+      <lon>-41.142424</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>350</id>
+    <name>Garden Mexico City Resort</name>
+    <city>Mexico City</city>
+    <price>96</price>
+    <rating>3.6</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-71.331641</lat>
+      <lon>148.041634</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>351</id>
+    <name>Luxe Mexico City Residence</name>
+    <city>Mexico City</city>
+    <price>77</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-69.671254</lat>
+      <lon>-31.937665</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>352</id>
+    <name>Grand Mexico City Hotel</name>
+    <city>Mexico City</city>
+    <price>89</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>33.883496</lat>
+      <lon>42.566046</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>353</id>
+    <name>Heritage Mexico City Lodge</name>
+    <city>Mexico City</city>
+    <price>88</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Pet Friendly</facility>
+      <facility>WiFi</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>78.186856</lat>
+      <lon>2.004326</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>354</id>
+    <name>Luxe Mexico City Residence</name>
+    <city>Mexico City</city>
+    <price>82</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Spa</facility>
+      <facility>Pool</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+      <facility>WiFi</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-49.912826</lat>
+      <lon>51.594233</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>355</id>
+    <name>Heritage Mexico City Residence</name>
+    <city>Mexico City</city>
+    <price>91</price>
+    <rating>4.6</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+      <facility>Spa</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>44.143014</lat>
+      <lon>-173.603114</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>356</id>
+    <name>Heritage Mexico City Resort</name>
+    <city>Mexico City</city>
+    <price>107</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Gym</facility>
+    </facilities>
+    <coordinates>
+      <lat>70.219962</lat>
+      <lon>22.439726</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>357</id>
+    <name>Metro Mexico City Lodge</name>
+    <city>Mexico City</city>
+    <price>78</price>
+    <rating>4.3</rating>
+    <facilities>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>10.827152</lat>
+      <lon>43.112869</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>358</id>
+    <name>Luxe Mexico City Lodge</name>
+    <city>Mexico City</city>
+    <price>78</price>
+    <rating>3.7</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-89.604549</lat>
+      <lon>-52.149968</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>359</id>
+    <name>Metro Mexico City Residence</name>
+    <city>Mexico City</city>
+    <price>86</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Parking</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>-64.719146</lat>
+      <lon>78.068201</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>360</id>
+    <name>Continental Mexico City Resort</name>
+    <city>Mexico City</city>
+    <price>105</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Breakfast</facility>
+      <facility>Bar</facility>
+      <facility>Pool</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>58.419746</lat>
+      <lon>-111.391645</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>361</id>
+    <name>Comfort Sao Paulo Hotel</name>
+    <city>Sao Paulo</city>
+    <price>120</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Pet Friendly</facility>
+    </facilities>
+    <coordinates>
+      <lat>82.114258</lat>
+      <lon>-131.531035</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>362</id>
+    <name>Luxe Sao Paulo Hotel</name>
+    <city>Sao Paulo</city>
+    <price>114</price>
+    <rating>4.2</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Restaurant</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+    </facilities>
+    <coordinates>
+      <lat>56.743948</lat>
+      <lon>-142.720574</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>363</id>
+    <name>Metro Sao Paulo Hostel</name>
+    <city>Sao Paulo</city>
+    <price>108</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Pool</facility>
+      <facility>Gym</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Parking</facility>
+    </facilities>
+    <coordinates>
+      <lat>84.688497</lat>
+      <lon>-16.975546</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>364</id>
+    <name>Central Sao Paulo Inn</name>
+    <city>Sao Paulo</city>
+    <price>96</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>AC</facility>
+      <facility>Pool</facility>
+    </facilities>
+    <coordinates>
+      <lat>-53.839965</lat>
+      <lon>44.700332</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>365</id>
+    <name>Elite Sao Paulo Lodge</name>
+    <city>Sao Paulo</city>
+    <price>105</price>
+    <rating>4.7</rating>
+    <facilities>
+      <facility>Airport Shuttle</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>46.939504</lat>
+      <lon>22.420876</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>366</id>
+    <name>Park Sao Paulo Hostel</name>
+    <city>Sao Paulo</city>
+    <price>147</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>WiFi</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Breakfast</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>-21.443344</lat>
+      <lon>-160.8966</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>367</id>
+    <name>Grand Sao Paulo Inn</name>
+    <city>Sao Paulo</city>
+    <price>117</price>
+    <rating>4.9</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>Gym</facility>
+      <facility>Parking</facility>
+      <facility>WiFi</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-53.279837</lat>
+      <lon>14.821951</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>368</id>
+    <name>Comfort Sao Paulo Residence</name>
+    <city>Sao Paulo</city>
+    <price>96</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>24/7 Reception</facility>
+      <facility>AC</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Bar</facility>
+    </facilities>
+    <coordinates>
+      <lat>-47.232815</lat>
+      <lon>102.350582</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>369</id>
+    <name>Harbor Sao Paulo Lodge</name>
+    <city>Sao Paulo</city>
+    <price>114</price>
+    <rating>4.8</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>WiFi</facility>
+      <facility>Restaurant</facility>
+    </facilities>
+    <coordinates>
+      <lat>43.860594</lat>
+      <lon>-106.8886</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>370</id>
+    <name>Garden Sao Paulo Residence</name>
+    <city>Sao Paulo</city>
+    <price>132</price>
+    <rating>3.9</rating>
+    <facilities>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Spa</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>42.921006</lat>
+      <lon>-109.271131</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>371</id>
+    <name>Continental Sao Paulo Inn</name>
+    <city>Sao Paulo</city>
+    <price>117</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+      <facility>Airport Shuttle</facility>
+    </facilities>
+    <coordinates>
+      <lat>-68.516314</lat>
+      <lon>-165.371676</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>372</id>
+    <name>Elite Sao Paulo Hostel</name>
+    <city>Sao Paulo</city>
+    <price>119</price>
+    <rating>4.4</rating>
+    <facilities>
+      <facility>WiFi</facility>
+      <facility>Spa</facility>
+      <facility>Restaurant</facility>
+      <facility>Parking</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-62.333391</lat>
+      <lon>-63.853189</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>373</id>
+    <name>Grand Sao Paulo Residence</name>
+    <city>Sao Paulo</city>
+    <price>143</price>
+    <rating>4.0</rating>
+    <facilities>
+      <facility>Restaurant</facility>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Spa</facility>
+      <facility>Breakfast</facility>
+    </facilities>
+    <coordinates>
+      <lat>51.125661</lat>
+      <lon>-65.570758</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>374</id>
+    <name>Plaza Sao Paulo Inn</name>
+    <city>Sao Paulo</city>
+    <price>89</price>
+    <rating>4.1</rating>
+    <facilities>
+      <facility>Bar</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>AC</facility>
+      <facility>24/7 Reception</facility>
+    </facilities>
+    <coordinates>
+      <lat>-73.4498</lat>
+      <lon>-100.368691</lon>
+    </coordinates>
+  </hotel>
+  <hotel>
+    <id>375</id>
+    <name>Plaza Sao Paulo Lodge</name>
+    <city>Sao Paulo</city>
+    <price>112</price>
+    <rating>4.5</rating>
+    <facilities>
+      <facility>Pet Friendly</facility>
+      <facility>Airport Shuttle</facility>
+      <facility>Restaurant</facility>
+      <facility>AC</facility>
+    </facilities>
+    <coordinates>
+      <lat>58.263912</lat>
+      <lon>173.207951</lon>
+    </coordinates>
+  </hotel>
+</hotels>
